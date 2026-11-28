@@ -40,3 +40,11 @@ Diferenciadores: formación y 10 años de experiencia real en aulas y hogares ·
 - **Formatos:** a cámara con consejos cortos · voz en off con clips del día a día · carruseles (listas, "qué esperar a cada edad") · historias con encuestas y caja de preguntas.
 - **Plataformas:** Instagram (principal), TikTok (alcance), reciclar en YouTube Shorts y Facebook Reels.
 - Pendiente: calendario semanal del reto de contenido (Planifica → Graba → Perfecciona → Publica).
+
+## Valores por pilar (para el reto de contenido, 28 nov 2026)
+Valores centrales de Magda: familia · lealtad · responsabilidad · servicio.
+| Pilar | Valor central | Valores que lo acompañan | Cómo se ve en el contenido |
+|---|---|---|---|
+| Me elijo | **Responsabilidad** | Amor propio · disciplina · constancia | Me hago cargo de mí: mi calma, mis hábitos, mi energía |
+| Fin del ciclo | **Familia** y **lealtad** | Perdón · conexión · respeto | Construyo vínculos que no repiten la historia; mi pareja y mis hijos como equipo |
+| Vida en orden | **Servicio** | Orden · calma · paciencia | Creo un hogar que cuida a todos: rutinas, espacios y momentos en familia |
