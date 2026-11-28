@@ -12,7 +12,7 @@ Enfoque actual: **oferta de padres** (`padres-crea/`). Oferta de mujeres en paus
 ## 🟡 Esta semana
 - [ ] **Reto de contenido** (Magda lo compartirá): desarrollarlo con las 4 etapas del contenido — Planifica · Graba · Perfecciona · Publica.
 - [ ] Plan de contenido orgánico en los 3 pilares (Vida en orden · Me elijo · Fin del ciclo) que lleve a la clase de cada miércoles.
-- [ ] Pirámide de identidad editorial (marca personal = valores, talento y personalidad en acción; sirve para crear comunidad, ganar visibilidad y transmitir valor y confianza).
+- [x] Pirámide de identidad editorial → `padres-crea/06-piramide-identidad-editorial.md` (revisar con Magda).
 - [ ] Trabajar los 4 frenos para crear contenido: momento perfecto · impostor · gratificación inmediata · el primer paso abruma.
 - [ ] Hoja de métricas: registros, asistencia, ventas por clase.
 - [ ] Guion de seguimiento (DM/llamada) para quien no asistió o mostró interés.

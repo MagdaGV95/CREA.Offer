@@ -1,0 +1,39 @@
+# Pirámide de identidad editorial — Maestra Magdalena (padres) — 28 nov 2026
+Marco del reto "Viraliza y pauta tu contenido" (Legacy). Se construye de abajo hacia arriba.
+
+## 1 · Identidad para una comunidad — "Define quién eres y hacia dónde vas"
+- **Quién soy:** Magdalena Gómez, maestra y educadora (Lic. Educación Preescolar, maestría en Gestión Educativa, 10 años con niños y familias). Esposa e hija que decidió romper el ciclo.
+- **Hacia dónde voy:** una comunidad de mamás y papás hispanos que crían con calma y conexión, con hijos de 0 a 6 años que cooperan y confían en ellos.
+- **Para quién:** familias que sienten que la crianza es un caos y no quieren repetir lo que vivieron.
+- **Valores:** familia · lealtad · responsabilidad · servicio.
+- **Mensaje:** El hogar que sueñas comienza contigo.
+
+## 2 · Identidad de marca — "Haz que te recuerden cuando todo se complica"
+Lo que quiero que recuerden en pleno berrinche:
+- **"Conecta antes de corregir."**
+- **"Nombre + acción + objeto."** ("Mateo, ponte los zapatos.")
+- **"Respira: tus hijos imitan al adulto que eres."**
+- **"Lo hago y me ves → lo hacemos juntos → lo haces y te veo."**
+Cómo me ven y me escuchan: "la Maestra Magdalena", voz calmada, cálida y firme; colores ciruela, salvia y dorado; dominio maestramagdalena.com.
+
+## 3 · Filosofía de marca — "Cada 'no' te hace más fuerte"
+A lo que digo NO:
+- No a los gritos ni a los castigos como forma de educar.
+- No a las soluciones rápidas: no hay atajos para un hogar en calma, hay pequeñas victorias repetidas.
+- No a la culpa: equivocarte no te hace mala mamá; repetirlo sin aprender, sí te detiene.
+- No a exigir de más ni de menos: cada edad tiene lo suyo.
+- No a repetir la historia: lo que no sanamos como hijos lo enseñamos sin querer como padres.
+- No a la perfección: pasos imperfectos, pero constantes.
+Lo que creo: los niños mejoran cuando los adultos se transforman a sí mismos.
+
+## 4 · Posicionamiento de tu marca — "Habla claro. Llega a tu gente"
+> La maestra que ayuda a mamás y papás de niños de 0 a 6 años a dejar de luchar con los berrinches y a lograr un hogar en calma, empezando por el adulto que sus hijos imitan.
+Diferenciadores: formación y 10 años de experiencia real en aulas y hogares · método propio (CREA, por dentro) · su propia historia de romper el ciclo · enfoque en el adulto, no solo en el niño.
+
+## 5 · Creación de contenido constante — "Publica sin parar"
+- **Ritmo:** lunes a viernes (sin fines de semana), grabando en 1 o 2 días a la semana y dejando todo programado.
+- **Rotación de pilares:** Vida en orden (problema) · Me elijo (solución en el adulto) · Fin del ciclo (resultado).
+- **Cada pieza invita a la clase gratuita del miércoles.**
+- **Formatos:** a cámara con consejos cortos · voz en off con clips del día a día · carruseles (listas, "qué esperar a cada edad") · historias con encuestas y caja de preguntas.
+- **Plataformas:** Instagram (principal), TikTok (alcance), reciclar en YouTube Shorts y Facebook Reels.
+- Pendiente: calendario semanal del reto de contenido (Planifica → Graba → Perfecciona → Publica).
