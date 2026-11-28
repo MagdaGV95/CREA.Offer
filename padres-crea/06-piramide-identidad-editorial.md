@@ -49,6 +49,11 @@ Valores centrales de Magda: familia · lealtad · responsabilidad · servicio.
 | Fin del ciclo | **Familia** y **lealtad** | Perdón · conexión · respeto | Construyo vínculos que no repiten la historia; mi pareja y mis hijos como equipo |
 | Vida en orden | **Servicio** | Orden · calma · paciencia | Creo un hogar que cuida a todos: rutinas, espacios y momentos en familia |
 
+### Esencia de cada pilar (no se pierde)
+- **Me elijo:** la responsabilidad de uno mismo con sus hábitos, su calma, su energía y su cuidado personal.
+- **Fin del ciclo:** los vínculos que construye (pareja, hijos, padres).
+- **Vida en orden:** las rutinas y los espacios que dan claridad y orden.
+
 ### Complemento (lo que agregó Magda, suma a lo anterior)
 Hilo que une los pilares: **el amor propio del adulto → el amor a otros → un hogar seguro → hijos que ven cómo se ve el amor propio y el amor a otros.**
 - **Me elijo + amor propio y felicidad interior:** el adulto conecta con su amor propio y encuentra la felicidad en sí mismo, no en otros ni en cosas externas; es su mejor versión primero para sí y después para su familia.
