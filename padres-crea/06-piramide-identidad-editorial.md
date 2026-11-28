@@ -41,10 +41,19 @@ Diferenciadores: formación y 10 años de experiencia real en aulas y hogares ·
 - **Plataformas:** Instagram (principal), TikTok (alcance), reciclar en YouTube Shorts y Facebook Reels.
 - Pendiente: calendario semanal del reto de contenido (Planifica → Graba → Perfecciona → Publica).
 
-## Valores por pilar (para el reto de contenido, 28 nov 2026)
-Valores centrales de Magda: familia · lealtad · responsabilidad · servicio.
-| Pilar | Valor central | Valores que lo acompañan | Cómo se ve en el contenido |
+## Valores por pilar (v2, 28 nov 2026 — con lo que agregó Magda)
+Idea que los une: **el amor propio del adulto → el amor a otros → un hogar seguro → hijos que ven cómo se ve el amor propio y el amor a otros.**
+Magda: el adulto conecta con su amor propio y encuentra la felicidad en sí mismo, no en otros ni en cosas externas; decide construir una vida compartida con una pareja intencionada en el mismo camino familiar; siendo primero la mejor versión para sí y después para su familia, juntos crean el ambiente de seguridad, confianza, respeto y amor en el que crían a sus hijos.
+
+| Pilar | Valores | Idea central | Cómo se ve en el contenido |
 |---|---|---|---|
-| Me elijo | **Responsabilidad** | Amor propio · disciplina · constancia | Me hago cargo de mí: mi calma, mis hábitos, mi energía |
-| Fin del ciclo | **Familia** y **lealtad** | Perdón · conexión · respeto | Construyo vínculos que no repiten la historia; mi pareja y mis hijos como equipo |
-| Vida en orden | **Servicio** | Orden · calma · paciencia | Creo un hogar que cuida a todos: rutinas, espacios y momentos en familia |
+| Me elijo | **Responsabilidad · amor propio** (+ disciplina, constancia) | La felicidad empieza en ti, no en otros ni en cosas externas | Me hago cargo de mí: mi calma, mis hábitos, mi energía; mi mejor versión primero para mí |
+| Fin del ciclo | **Familia · lealtad · compromiso** (+ respeto, confianza, perdón) | Decidir construir una vida compartida con alguien que recorre el mismo camino | Pareja intencionada y en equipo; vínculos que no repiten la historia |
+| Vida en orden | **Servicio · seguridad · amor** (+ orden, calma, paciencia) | Juntos creamos el ambiente donde crecen nuestros hijos | Rutinas, espacios y momentos que dan seguridad; los hijos ven el amor en acción |
+
+## Tipos de contenido en Instagram (reto)
+| Tipo | Para qué | Uso por pilar |
+|---|---|---|
+| Reels | Alcance rápido, visibilidad | Ganchos de dolor (Vida en orden) y frases de identidad (Me elijo) |
+| Carruseles | Educan, atraen, convierten | "Qué esperar a cada edad", consignas, rutinas; invitación a la clase |
+| Historias | Conectan todos los días | Mi día real: entrenar, el hogar, mi matrimonio (Fin del ciclo); encuestas y recordatorio de la clase |
