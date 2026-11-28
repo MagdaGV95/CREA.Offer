@@ -6,7 +6,7 @@ Marco del reto "Viraliza y pauta tu contenido" (Legacy). Se construye de abajo h
 - **Hacia dónde voy:** una comunidad de mamás y papás hispanos que crían con calma y conexión, con hijos de 0 a 6 años que cooperan y confían en ellos.
 - **Para quién:** familias que sienten que la crianza es un caos y no quieren repetir lo que vivieron.
 - **Valores:** familia · lealtad · responsabilidad · servicio.
-- **Mensaje:** El hogar que sueñas comienza contigo.
+- **Hacia dónde llevo a la comunidad:** a hogares en calma, construidos desde el liderazgo de cada mamá y papá.
 
 ## 2 · Identidad de marca — "Haz que te recuerden cuando todo se complica"
 Lo que quiero que recuerden en pleno berrinche:
@@ -17,7 +17,10 @@ Lo que quiero que recuerden en pleno berrinche:
 Cómo me ven y me escuchan: "la Maestra Magdalena", voz calmada, cálida y firme; colores ciruela, salvia y dorado; dominio maestramagdalena.com.
 
 ## 3 · Filosofía de marca — "Cada 'no' te hace más fuerte"
-A lo que digo NO:
+**Mi filosofía: "El hogar que sueñas comienza contigo."**
+El cambio de una familia empieza por el adulto: cuando tú cambias, tus hijos imitan ese cambio y tu casa se transforma.
+
+Lo que esa filosofía me hace decir que NO:
 - No a los gritos ni a los castigos como forma de educar.
 - No a las soluciones rápidas: no hay atajos para un hogar en calma, hay pequeñas victorias repetidas.
 - No a la culpa: equivocarte no te hace mala mamá; repetirlo sin aprender, sí te detiene.
