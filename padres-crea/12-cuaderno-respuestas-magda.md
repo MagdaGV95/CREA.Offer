@@ -18,7 +18,7 @@ Estas preguntas las responde **Magda directamente, con sus palabras**. Escribe s
 
 ## B. Tus valores ✅ (respondido por Magda, 5 dic 2026)
 1. ¿Qué cosas considero verdaderamente importantes en la vida y en mi trabajo?
-   > Vivir en libertad, sentir libertad. Tener el poder de elegir. Compartir con la familia, pasar tiempo juntos, enseñarle a mis futuros hijos que… [Magda: termina esta frase]
+   > Vivir en libertad, sentir libertad. Tener el poder de elegir. Compartir con la familia, pasar tiempo juntos, enseñarle a mis futuros hijos que la vida que sueñan es posible con las acciones que tomen hoy, que los acercan a lo que quieren, no a lo que los aleja.
 2. ¿Qué me molesta profundamente ver en mi industria o en la sociedad?
    > Lucha de poder entre hombres y mujeres, pensando que somos enemigos cuando juntos somos pilares familiares. Escuchar gente diciéndole a otros que se divorcien o que no tengan hijos. Pienso que hombres y mujeres deberíamos hacernos responsables cada uno de nuestra parte.
 3. ¿Qué principios jamás quisiera traicionar, sin importar el contexto?
@@ -29,8 +29,8 @@ Estas preguntas las responde **Magda directamente, con sus palabras**. Escribe s
 ## C. Valor de transformación
 1. ¿Mi transformación da estatus, tiempo, dinero o calidad de vida?
    > Siento que da tiempo, calidad de vida y en parte estatus, porque el hombre crece ante otros hombres cuando se vuelve un proveedor y protector de su hogar, y la mujer crece en estatus cuando se puede enfocar en ella, su bienestar y en poner firmes valores en su familia.
-2. ¿Por qué vale más que el dinero?
-3. ¿Cuánto vale esa transformación? (tiempo, dinero o sufrimiento que ahorra)
+2. ¿Por qué vale más que el dinero? / 3. ¿Cuánto vale esa transformación? (respondidas juntas)
+   > Se intercambia tiempo por dinero. Puedes acelerar el proceso de conexión contigo mismo, con otros e incluso con los hijos porque ya atravesé ese camino; incluso aunque no tengo hijos, esto me funciona con niños de diferentes nacionalidades y edades, porque comparten en común ser seres humanos que buscan conexión, cercanía, guía. Con fundamentos pedagógicos y en neurociencia. Cuando un matrimonio decide crecer su familia con la llegada de un hijo, cambia por completo su vida; algo que soñaban y anhelaban puede ser algo retador sin las herramientas correctas. Con estrategia y herramientas pueden tener comunicación, conexión y estructura que acompañe sus rutinas familiares diarias. El adulto que lidera dirige la atención a lo importante, muestra cómo se ve y se vive el amor, cómo se repara, cómo se construye, cómo te levantas, cómo te enfrentas a desafíos, cómo vuelves a intentarlo una vez más, cómo creer en ti. El hogar se construye con los adultos a cargo, con su liderazgo.
 4. Resúmelo en una frase:
 5. Resúmelo en una palabra:
 
@@ -117,6 +117,16 @@ Responder por cada pilar: Vida en orden · Me elijo · Fin del ciclo.
 2. ¿Qué territorio quiero construir a largo plazo?
 3. ¿Qué quiero que la gente piense cuando piense en mí?
 "Tu línea editorial es el punto donde tu verdad se encuentra con la necesidad real de otros."
+
+## M. La ecuación de tu línea editorial
+Valores + Pilares de valor + Dolores y deseos + Transformación = Línea editorial.
+
+## N. Redacta tu primera versión de línea editorial (ejercicio final)
+- **Mis 3 pilares de valor:** Mi marca se construye alrededor de: ______, ______, ______.
+- **Los dolores y deseos de mi audiencia:** Conectan con personas que viven dolores como ______ y desean profundamente ______.
+- **La conversación que lidero:** La conversación que quiero liderar públicamente es: ______.
+- **La transformación que represento:** A través de mi contenido y productos, quiero ayudar a mi audiencia a: ______.
+Validar: ¿Esto me representa de verdad y se entiende claramente lo que sostengo? ¿Conecta con una audiencia real y con dolores concretos? ¿Tiene suficiente profundidad para generar contenido, podcast, libros, eventos y productos? ¿Me da dirección real para construir una marca más clara y más poderosa?
 
 ## J. Pilar → persona → dolor → deseo → transformación (diapositiva del reto)
 Por cada pilar: Pilar de valor (propuesta central y enfoque) → Tipo de persona (audiencia ideal y rasgos) → Dolor profundo (problema emocional o práctico) → Deseo real (resultado o anhelo concreto) → Transformación (estado esperado tras el cambio).
