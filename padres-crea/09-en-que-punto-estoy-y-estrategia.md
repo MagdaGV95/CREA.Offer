@@ -2,7 +2,7 @@
 Borrador con lo que sé de Magda. Las partes marcadas con [confirmar] son suyas.
 
 ## 1. Define tu meta
-- Meta de negocio: al menos **50 familias** en Hogar en Armonía antes del 10 de enero de 2027.
+- Meta de negocio: al menos **50 familias** en [NOMBRE DE LA OFERTA 1] antes del 10 de enero de 2027.
 - Meta de contenido: publicar **de lunes a viernes**, sin fallar, y llenar la clase gratuita de **cada miércoles**.
 - Meta de proceso: grabar en **1 o 2 días** y dejar todo programado.
 

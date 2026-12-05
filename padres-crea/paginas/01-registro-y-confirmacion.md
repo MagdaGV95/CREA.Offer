@@ -105,7 +105,7 @@ Asunto: 🔴 Estamos en vivo
 **Correo 6 · Después de la clase (jueves, 10 am)** — solo a quienes se registraron
 Asunto: Lo que te perdiste anoche (o lo que no quiero que olvides)
 Hola, [nombre]:
-Anoche compartí los 3 secretos para dejar de luchar con los berrinches y presenté **Hogar en Armonía**, mi programa en vivo de 8 semanas que empieza el 11 de enero.
+Anoche compartí los 3 secretos para dejar de luchar con los berrinches y presenté **[NOMBRE DE LA OFERTA 1]**, mi programa en vivo de 8 semanas que empieza el 11 de enero.
 Si estuviste, gracias. Si no pudiste, no te preocupes: la próxima clase gratuita es el miércoles [fecha] a las 9:00 pm. Regístrate aquí: [ENLACE]
 Y si ya sabes que quieres transformar las mañanas, comidas y noches en tu casa, aquí está toda la información, con el precio de preventa: [ENLACE PÁGINA DE VENTA]
 Magdalena

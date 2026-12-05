@@ -22,7 +22,7 @@ Enfoque actual: **oferta de padres** (`padres-crea/`). Oferta de mujeres en paus
 - [ ] Instalar el pixel de Meta en las páginas (aunque no haya anuncios).
 
 ## 🟢 Antes del 11 de enero
-- [ ] Nombre final de la Oferta 1 (provisional: Hogar en Armonía) y de la marca (¿Vínculo Familiar?).
+- [ ] Nombre de la Oferta 1 ("Hogar en Armonía" descartado; sin lenguaje de víctima) y de la marca (¿Vínculo Familiar?).
 - [ ] Temas de las clases ocultas: mar 8 dic y mar 29 dic, 9–10 pm NY (tema + Q&A).
 - [ ] Planear el contenido de las 8 semanas (16 clases, tema + Q&A).
 - [ ] Formulario "Mi punto de partida" y agenda para las llamadas de diagnóstico y seguimiento.

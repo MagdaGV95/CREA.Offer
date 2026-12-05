@@ -1,6 +1,6 @@
 # Embudo de venta — Sales page, compra, thank you y delivery (21 nov 2026)
 Flujo: al final de la clase gratuita → **Sales page** → **Purchase page** → **Thank you page** (inmediata) → **Delivery page** (acceso al programa).
-Oferta: **Hogar en Armonía** (nombre provisional) · 8 semanas en vivo · 11 ene – 5 mar 2027 · martes y jueves 9–10 pm NY.
+Oferta: **[NOMBRE DE LA OFERTA 1]** (nombre provisional) · 8 semanas en vivo · 11 ene – 5 mar 2027 · martes y jueves 9–10 pm NY.
 
 ---
 
@@ -8,7 +8,7 @@ Oferta: **Hogar en Armonía** (nombre provisional) · 8 semanas en vivo · 11 en
 URL sugerida: maestramagdalena.com/hogar-en-armonia
 
 **Pre-título:** Programa en vivo de 8 semanas · Empieza el 11 de enero de 2027
-**Título:** Hogar en Armonía
+**Título:** [NOMBRE DE LA OFERTA 1]
 **Subtítulo:** En 8 semanas dejas de luchar con los berrinches y conviertes las mañanas, comidas y noches en momentos de calma, con hijos que cooperan, ganan autonomía y confían en ti. Sin gritos ni castigos.
 **Botón:** QUIERO ENTRAR CON PRECIO DE PREVENTA
 
@@ -80,7 +80,7 @@ Soy Magdalena Gómez, maestra y educadora, licenciada en Educación Preescolar c
 URL sugerida: maestramagdalena.com/inscripcion
 
 **Título:** Estás a un paso de un hogar en armonía
-**Resumen:** Hogar en Armonía · Programa en vivo de 8 semanas · Inicia el 11 de enero de 2027
+**Resumen:** [NOMBRE DE LA OFERTA 1] · Programa en vivo de 8 semanas · Inicia el 11 de enero de 2027
 **Precio:** [PRECIO DE LA VENTANA] USD · o 3 pagos de [MONTO] USD
 **Campos:** Nombre(s) · Apellido(s) · Correo · Lada + WhatsApp · País · Datos de pago · [ ] Acepto términos y condiciones
 **Botón:** COMPLETAR MI INSCRIPCIÓN
@@ -92,7 +92,7 @@ URL sugerida: maestramagdalena.com/inscripcion
 ## PÁGINA 5 · Thank you page (justo después de pagar)
 URL sugerida: maestramagdalena.com/bienvenida
 
-**Título:** ¡Bienvenida a Hogar en Armonía! 🎉
+**Título:** ¡Bienvenida a [NOMBRE DE LA OFERTA 1]! 🎉
 **Texto:** Tu primera victoria ya sucedió: decidiste empezar por ti. Gracias por tu confianza.
 **Sorpresa (bono oculto de preventa):** Por inscribirte antes, tienes acceso a **2 clases en vivo exclusivas**: martes 8 de diciembre y martes 29 de diciembre, 9–10 pm (Nueva York). Te enviaremos el enlace por correo.
 (Mostrar solo si compró antes de cada fecha: hasta el 7 dic para el 8 dic; hasta el 28 dic para el 29 dic.)
@@ -106,7 +106,7 @@ URL sugerida: maestramagdalena.com/bienvenida
 ## PÁGINA 6 · Delivery page (área de acceso)
 URL sugerida: maestramagdalena.com/acceso (protegida o enviada solo por correo)
 
-**Título:** Tu espacio en Hogar en Armonía
+**Título:** Tu espacio en [NOMBRE DE LA OFERTA 1]
 **1. Únete a la comunidad privada** — Botón: ENTRAR A LA COMUNIDAD
 **2. Llena tu formulario "Mi punto de partida"** — Botón: LLENAR FORMULARIO (lo uso para tu llamada de diagnóstico)
 **3. Agenda tu llamada 1:1** (si ganaste el bono) — Botón: AGENDAR MI LLAMADA
@@ -122,7 +122,7 @@ URL sugerida: maestramagdalena.com/acceso (protegida o enviada solo por correo)
 ---
 
 ## Correos de compra (automatizados)
-1. **Inmediato:** "¡Bienvenida! Tus accesos a Hogar en Armonía" (enlace a la delivery page, comunidad, formulario, calendario).
+1. **Inmediato:** "¡Bienvenida! Tus accesos a [NOMBRE DE LA OFERTA 1]" (enlace a la delivery page, comunidad, formulario, calendario).
 2. **Bono oculto:** "Tu regalo por entrar en preventa" (enlace a las clases del 8 y 29 de diciembre), una semana antes de cada clase y el mismo día.
 3. **Recordatorio de inicio:** 7 días, 1 día y 1 hora antes del 11 de enero.
 4. **Pagos en 3:** aviso antes de cada cobro.

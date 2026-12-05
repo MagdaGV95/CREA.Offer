@@ -1,4 +1,4 @@
-# Oferta irresistible 1 para padres — Hogar en Armonía (nombre provisional) — 21 nov 2026
+# Oferta irresistible 1 para padres — [NOMBRE DE LA OFERTA 1] — 21 nov 2026
 
 Objetivo: que el valor se vea muy por encima del precio, que el precio parezca pequeño y que entrar (aunque sea en pagos) sea la decisión obvia.
 Se presenta al final de la clase gratuita semanal ("Los 3 secretos para dejar de luchar con los berrinches"). CREA va por dentro; afuera se habla de resultados.

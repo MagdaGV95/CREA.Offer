@@ -23,7 +23,7 @@ Cada pieza invita a la clase gratuita del miércoles.
 | Nivel | Oferta | Dimensión | Precio |
 |---|---|---|---|
 | 0 | Clase gratuita semanal (miércoles 9 pm NY): "Los 3 secretos para dejar de luchar con los berrinches" | — | 0 |
-| 1 | Hogar en Armonía (provisional) | Saber saber | preventa 847 → regular 1,097 |
+| 1 | [NOMBRE DE LA OFERTA 1] | Saber saber | preventa 847 → regular 1,097 |
 | 2 | Lidera tu Hogar: liderazgo parental | Saber ser | por definir |
 | 3 | Familias Inquebrantables: 1:1 en grupo pequeño, análisis de conducta y videos | Saber hacer | ≈ 4,097 (2,500 netos) |
 
@@ -34,7 +34,7 @@ Cada pieza invita a la clase gratuita del miércoles.
 - Al final: presentación de la Oferta 1.
 - Fechas: 25 nov (o 2 dic si no llega la landing) · 2, 9, 16 dic · 23 y 30 dic opcionales · 6 ene.
 
-## 6. Oferta 1: Hogar en Armonía (provisional)
+## 6. Oferta 1: [NOMBRE DE LA OFERTA 1]
 **Promesa:** En 8 semanas dejas de luchar con los berrinches y conviertes las mañanas, comidas y noches en momentos de calma, con hijos que cooperan, ganan autonomía y confían en ti. Sin gritos ni castigos, empezando por el adulto que ellos imitan.
 **Formato:** 8 semanas en vivo, 11 ene – 5 mar 2027, martes y jueves 9–10 pm NY. Cada clase: tema (~40 min) + preguntas y respuestas (~20 min). Todo grabado; después será curso pregrabado.
 **Se presenta por momentos del día, no por temario.**
