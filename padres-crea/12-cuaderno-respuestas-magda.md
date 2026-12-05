@@ -99,13 +99,17 @@ Lectura: 5 (potencial humano) y 6 (familia) son paraguas amplios, mejor como ter
 5. ¿Qué problema tiene hoy que sí estaría dispuesta a pagar por resolver?
    > Lidia con berrinches de sus hijos; su hijo llora y no sabe cómo ayudarlo; no logra regular su sueño. Siente que su hijo no lo escucha, que está cargando con todo.
 6. ¿Qué tan consciente es de su problema y qué tan urgente lo siente?
-   > Sabe que algo no está funcionando, siente que podría mejorar pero no sabe cómo hacerlo. Tiene el anhelo de… [Magda: termina esta frase]
+   > Sabe que algo no está funcionando, siente que podría mejorar pero no sabe cómo hacerlo. Tiene el anhelo de que sus hijos puedan comunicarse con confianza y seguridad, que desarrollen autonomía progresivamente mientras ellos recuperan tiempo y energía. Quieren que sus hijos s… [Magda: termina esta frase]
 7. ¿Qué tipo de resultados ya intentó conseguir sin éxito?
    > Terapias, recursos de internet con reels, alguna estrategia que vio en internet. Escuchó consejos de amigos, familiares.
 8. ¿Qué tipo de soluciones ya probó y por qué no le funcionaron?
+   > Terapias, consejos de vecinos, amigos, familiares. Intentó seguir páginas de internet, cosas que vio en un reel.
 9. ¿Qué tendría que pasar para que diga: "ya no quiero seguir así, necesito ayuda"?
+   > Circunstancia emocional de agotamiento, cansancio físico y/o emocional. La sensación de estar haciéndolo solo. Baja energía, dolor de cuerpo, culpabilidad; explota.
 10. ¿Qué tipo de lenguaje, tono y estilo de comunicación la harían sentir vista y comprendida?
+   > Lenguaje sencillo, fácil de comprender; un tono cálido y empático.
 11. ¿Qué clase de autoridad respeta y en qué tipo de guía sí confiaría?
+   > A quien lo valida, le explica de dónde viene y lo acompaña en su siguiente paso. Alguien que tiene años con familias y niños, que es un profesional de la educación.
 12. ¿Qué objeciones, resistencias o miedos podrían impedirle comprarme?
 13. ¿Qué transformación valoraría tanto que justificaría invertir tiempo, dinero y energía conmigo?
 14. ¿Qué versión de sí misma quiere convertirse en los próximos 6 a 12 meses?

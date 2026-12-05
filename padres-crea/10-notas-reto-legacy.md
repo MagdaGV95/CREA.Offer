@@ -18,8 +18,23 @@ Aplicado a Magda: `padres-crea/06-piramide-identidad-editorial.md`.
 ## Las 9 conversaciones del evento de conversión
 Dos bloques: uno construye confianza y autoridad; el otro presenta y cierra la oferta.
 - **Sobre la oportunidad:** 01 Oportunidad (es la mejor opción para transformar) · 02 Inversión (vale más de lo que pagas) · 03 Tiempo (es el momento de actuar ya).
-- **Los 3 secretos del prospecto:** [pendiente: Magda enviará detalle].
-- **Las 3 reacciones de confianza:** [pendiente: Magda enviará detalle].
+- **Sobre mí (YO como empresaria) — 3 reacciones de confianza, con demostraciones de valor en el evento:**
+  - "Me cae bien" → **Agrado** (ya conectó conmigo; mostrarme vulnerable) — elementos de agradabilidad.
+  - "Confío en él/ella" → **Confianza** (mi personalidad le parece confiable) — elementos de confianza.
+  - "¡Wow, sí sabe y es la autoridad!" → **Autoridad** (se da cuenta de que sé de qué hablo y me vuelvo referente) — elementos de autoridad.
+- **Sobre el prospecto (sí mismo) — los 3 secretos:**
+  - Secreto 1 → **Vehículo:** "Eso es para mí", "lo quiero y lo necesito ahora" (la transformación que ofrezco).
+  - Secreto 2 → **Persona:** "Yo sí puedo utilizar ese vehículo", "tengo todo lo necesario" (si duda de su potencial, no lo va a querer).
+  - Secreto 3 → **Resultado:** "Yo sé que lo voy a poder lograr a pesar de los retos externos" (si culpa a un factor externo, dudará de que puede).
+- **Sobre la oportunidad (mi oferta):**
+  - Oportunidad: "Esta es la mejor oportunidad que tengo para lograr la transformación que quiero" → presentación de la oferta (debe ser irresistible).
+  - Inversión: "Esto vale mucho más de lo que voy a invertir" (le demuestro cuánto dinero, tiempo, amor o salud pierde por no saber hacerlo) → stacking de valor (precio + apilamiento).
+  - Tiempo: "El mejor momento para hacerlo es ahora y no puedo posponerlo" → cierres de venta (urgencia).
+"Todo lo que hagas se trata sobre su transformación, no la tuya." Tu personalidad y la razón por la que haces las cosas afectan la conversión.
+
+## Eventos de conversión
+- Funcionan porque son escalables, automatizables, extremadamente rentables e incluso delegables. Hay curva de aprendizaje (como andar en bici); da kilometraje ver y analizar eventos de conversión.
+- Prospecto → (catalizador: lo que provoca el cambio) → cliente. Vendes resultados; la persona paga feliz a cambio de la transformación. Lo que vende es el proceso interno que vive la persona, influenciado por el proceso externo que tú realizas al ofrecerle un resultado.
 Resultado: con las 9 conversaciones cumplidas se cierran ventas de forma consistente y ética.
 Pendiente: revisar la presentación de venta (https://claude.ai/artifact/CzsTGMPxVomZMqKRac8dgz) para que cubra las 9.
 
