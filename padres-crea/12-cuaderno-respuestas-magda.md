@@ -111,12 +111,17 @@ Lectura: 5 (potencial humano) y 6 (familia) son paraguas amplios, mejor como ter
 11. ¿Qué clase de autoridad respeta y en qué tipo de guía sí confiaría?
    > A quien lo valida, le explica de dónde viene y lo acompaña en su siguiente paso. Alguien que tiene años con familias y niños, que es un profesional de la educación.
 12. ¿Qué objeciones, resistencias o miedos podrían impedirle comprarme?
+   > No creerse capaz. Miedo a repetir como aprendió. Comenzar y luego abandonar.
 13. ¿Qué transformación valoraría tanto que justificaría invertir tiempo, dinero y energía conmigo?
+   > Recuperar tiempo, tener mayor conexión con sus hijos. Sentirse con seguridad y confianza en su rol como padre/madre.
 14. ¿Qué versión de sí misma quiere convertirse en los próximos 6 a 12 meses?
+   > Un padre que lidera con autoridad; sus hijos lo siguen. Su pareja lo respeta y admira. Recuperó fortaleza interior que se refleja en su contexto exterior.
 15. Si describiera a mi cliente ideal en una sola frase, ¿quién es, qué le duele y qué está tratando de lograr desesperadamente?
+   > Es un padre/madre que quiere acompañar el desarrollo de sus hijos pero no sabe cómo hacerlo.
 
 ## G. Identifica los dolores de tu audiencia según tu línea editorial (15)
 1. ¿Qué tipo de personas se sentirían naturalmente atraídas por los temas que yo quiero comunicar?
+   > Padres primerizos.
 2. ¿Qué les duele hoy a esas personas en las áreas donde yo tengo valor para aportar?
 3. ¿Qué frustraciones viven repetidamente relacionadas con mis pilares o temas centrales?
 4. ¿Qué les está costando tiempo, dinero, paz, claridad, resultados o dirección?
