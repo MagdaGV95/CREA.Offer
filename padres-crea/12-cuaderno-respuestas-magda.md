@@ -93,10 +93,15 @@ Lectura: 5 (potencial humano) y 6 (familia) son paraguas amplios, mejor como ter
 2. ¿En qué etapa de vida, negocio o transformación se encuentra esa persona?
    > Están en matrimonio, con su primer o segundo hijo, con ánimos de aprender cómo acompañarlos en su desarrollo, o quizás se encuentran en los berrinches, donde necesitan apoyo con la comunicación, rutinas y transiciones para que los días y noches fluyan con más calma.
 3. ¿Qué responsabilidades, presiones o metas carga hoy?
+   > La responsabilidad de acompañar a su hijo mientras sostiene su hogar e intenta no olvidarse de sí mismo.
 4. ¿Qué está intentando construir, resolver o cambiar en este momento de su vida?
+   > Intenta sostener su hogar, su trabajo, a sus hijos, no perder su matrimonio y a sí mismo.
 5. ¿Qué problema tiene hoy que sí estaría dispuesta a pagar por resolver?
+   > Lidia con berrinches de sus hijos; su hijo llora y no sabe cómo ayudarlo; no logra regular su sueño. Siente que su hijo no lo escucha, que está cargando con todo.
 6. ¿Qué tan consciente es de su problema y qué tan urgente lo siente?
+   > Sabe que algo no está funcionando, siente que podría mejorar pero no sabe cómo hacerlo. Tiene el anhelo de… [Magda: termina esta frase]
 7. ¿Qué tipo de resultados ya intentó conseguir sin éxito?
+   > Terapias, recursos de internet con reels, alguna estrategia que vio en internet. Escuchó consejos de amigos, familiares.
 8. ¿Qué tipo de soluciones ya probó y por qué no le funcionaron?
 9. ¿Qué tendría que pasar para que diga: "ya no quiero seguir así, necesito ayuda"?
 10. ¿Qué tipo de lenguaje, tono y estilo de comunicación la harían sentir vista y comprendida?
@@ -157,6 +162,40 @@ Validar: ¿Esto me representa de verdad y se entiende claramente lo que sostengo
 1. **Identifica en dónde estás.** Ejercicio: ¿Qué sí tengo? Revisa tus recursos, tu potencial y tu punto de partida.
 2. **Identifica a dónde quieres llegar.** Visión → Meta AMARTE: Amor, Medible, Alcanzable, Relevante, Tiempo, Específico.
 3. **Identifica qué necesitas para llegar ahí.** Define qué tiene que pasar, cómo sabrás que llegaste y qué acciones hacer.
+
+## P. Encuentra tu Ikigai
+1. ¿Qué me gusta? (pasión)
+2. ¿En qué soy buena? (talento)
+3. ¿Qué necesitan los demás? (vocación / misión)
+4. ¿Por qué están dispuestos a pagar los demás? (trabajo)
+
+## Q. Lo que aprendí y en qué tengo años de experiencia
+- ¿Qué me hubiera gustado aprender? ¿Qué me hubiera servido? ¿Qué me hubiera ahorrado dinero? ¿Qué me hubiera ahorrado tiempo?
+- ¿Cuáles son los procesos que tuve que seguir o aprender? ¿Cuáles puedo enseñar? ¿Cuáles puedo compartir? ¿Cuáles puedo mostrar?
+- ¿En qué tengo años de experiencia?
+
+## R. Análisis de mercado
+¿Quién lo hace muy bien? (lista de 10 → el o la mejor) · ¿Qué hace bien? · ¿Por qué lo hace bien? · ¿Qué podría hacer mejor? · ¿Cuál es su distintivo? · ¿Qué los distingue de los demás? · ¿Cuál es su oferta (A, B, C)? · ¿Qué es lo que verdaderamente ofrece? (transformación) · ¿Por qué tiene tantos clientes? · ¿Qué lo distingue de sus competidores? (secret sauce)
+YO: ¿Cómo lo puedo hacer mejor? ¿Qué puedo modelar? ¿Qué tengo que evitar?
+
+## S. La gente solo compra transformación (estatus, dinero, salud, amor/felicidad) — Extra
+1. ¿Cuál es la principal transformación que ofrece mi oferta irresistible?
+2. En 1 o 2 palabras, ¿cuál es la principal transformación que va a recibir mi cliente?
+3. ¿Cómo le explicaría a un niño de 7 años a qué me dedico o cómo ayudo a los demás?
+4. ¿Cómo me gustaría ser reconocida por mi carrera?
+5. ¿Cómo puedo explicar en qué soy experta? "Soy experta en…"
+6. ¿Cómo ayudo a las demás personas? "Te ayudo a…"
+
+## T. Psicología del comprador
+¿Quién es mi audiencia? · ¿Qué quieren lograr? (job to be done, de A a B: entre más larga la distancia, más dispuestos a pagar) · ¿Por qué ahora? · ¿Para qué quieren lograrlo?
+Camino: inconsciente → consciente de la necesidad → encontrar solución → analizando opciones → selección (redes sociales hasta encontrar solución; eventos de conversión para elegir). Ser una opción → la mejor opción → la única opción.
+
+## U. Filosofía de marca (sé tú)
+1. ¿Quién soy (en fondo)?
+2. ¿Qué me gusta de la vida?
+3. ¿Qué no me gusta de la vida?
+4. ¿Cuál es mi mayor miedo?
+5. ¿Cuál es mi sueño más grande?
 
 ## J. Pilar → persona → dolor → deseo → transformación (diapositiva del reto)
 Por cada pilar: Pilar de valor (propuesta central y enfoque) → Tipo de persona (audiencia ideal y rasgos) → Dolor profundo (problema emocional o práctico) → Deseo real (resultado o anhelo concreto) → Transformación (estado esperado tras el cambio).
