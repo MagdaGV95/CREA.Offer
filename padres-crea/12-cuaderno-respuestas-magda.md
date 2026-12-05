@@ -55,7 +55,7 @@ Lectura: 5 (potencial humano) y 6 (familia) son paraguas amplios, mejor como ter
 1. ¿Qué temas me importan tanto que podría hablar de ellos durante años sin cansarme?
    > De la familia, del desarrollo personal.
 2. ¿Qué problemas, conversaciones o transformaciones me obsesiona entender, resolver o enseñar?
-   > Acerca del comportamiento humano, tanto en niños como en adultos, el aprendizaje, la plasticidad.
+   > Acerca del comportamiento humano, tanto en niños como en adultos, el aprendizaje, la plasticidad, la metacognición.
 3. ¿Qué temas están profundamente conectados con mi historia, mis aprendizajes y mi experiencia de vida?
 4. ¿Qué valores sostienen mi forma de pensar, comunicar y servir?
 5. ¿Qué ideas, principios o verdades quisiera repetir públicamente una y otra vez?
