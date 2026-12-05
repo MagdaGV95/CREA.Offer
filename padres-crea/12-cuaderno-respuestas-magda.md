@@ -4,12 +4,17 @@ Estas preguntas las responde **Magda directamente, con sus palabras**. Escribe s
 
 ---
 
-## A. Detecta los temas que ya viven dentro de ti
+## A. Detecta los temas que ya viven dentro de ti ✅ (respondido por Magda, 5 dic 2026)
 1. ¿Qué temas me importan de verdad y qué conversaciones disfruto tener una y otra vez?
+   > De familia, desarrollo personal, de matrimonio.
 2. ¿Qué problemas humanos, sociales, emocionales o profesionales me llaman la atención?
+   > El sentirse solo. El poder de pertenecer a una familia.
 3. ¿Qué temas investigo incluso cuando nadie me lo pide y qué me gustaría que más personas entendieran?
+   > Cada uno de nosotros es responsable del presente y el futuro. El pasado no se puede cambiar, pero en el hoy moldeamos el futuro de la relación que queremos con nosotros mismos, con nuestra familia.
 4. ¿Qué he vivido que me hizo pensar diferente y qué errores podría ayudar a otros a evitar?
+   > Soy sobreviviente de abuso sexual que, al intentar encontrar palabras de aliento, no las encontré al crecer en una familia fracturada. Tomé distancia con mis padres, pero decidí mejorar esa relación dando yo esos primeros pasos, empezando primero conmigo.
 5. ¿Qué me hubiera gustado aprender antes y qué siento que podría enseñar con claridad hoy?
+   > Que yo tenía las respuestas en mis deseos, que soy una persona capaz, que en la vulnerabilidad se esconde mi valentía, que depende de mí hacer lo mejor que pueda, que el miedo se puede vencer con exposición.
 
 ## B. Tus valores
 1. ¿Qué cosas considero verdaderamente importantes en la vida y en mi trabajo?
@@ -94,6 +99,9 @@ Preguntas de apoyo: ¿Esto de verdad me representa con profundidad? ¿Podría ha
 3. **Producto o servicio en tendencia:** ¿Qué puedo ofrecer que haga que la gente se sienta bien o contenta, quiera presumirlo y cada vez más personas lo quieran consumir?
 4. **Alta demanda de mercado:** ¿Qué puedo ofrecer que cada vez más personas nuevas consuman, que millones en el mundo quieran y necesiten, y que hoy se busque y se compre?
 5. **Todavía poca penetración de mercado:** ¿Qué puedo ofrecer que mucha más gente todavía no conoce, que se está apenas enterando, y que pocas personas consumen todavía?
+
+## J. Pilar → persona → dolor → deseo → transformación (diapositiva del reto)
+Por cada pilar: Pilar de valor (propuesta central y enfoque) → Tipo de persona (audiencia ideal y rasgos) → Dolor profundo (problema emocional o práctico) → Deseo real (resultado o anhelo concreto) → Transformación (estado esperado tras el cambio).
 
 ## I. Para completar después
 - Mi visión a 5 años:
