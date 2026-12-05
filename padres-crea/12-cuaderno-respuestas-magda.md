@@ -16,14 +16,19 @@ Estas preguntas las responde **Magda directamente, con sus palabras**. Escribe s
 5. ¿Qué me hubiera gustado aprender antes y qué siento que podría enseñar con claridad hoy?
    > Que yo tenía las respuestas en mis deseos, que soy una persona capaz, que en la vulnerabilidad se esconde mi valentía, que depende de mí hacer lo mejor que pueda, que el miedo se puede vencer con exposición.
 
-## B. Tus valores
+## B. Tus valores ✅ (respondido por Magda, 5 dic 2026)
 1. ¿Qué cosas considero verdaderamente importantes en la vida y en mi trabajo?
+   > Vivir en libertad, sentir libertad. Tener el poder de elegir. Compartir con la familia, pasar tiempo juntos, enseñarle a mis futuros hijos que… [Magda: termina esta frase]
 2. ¿Qué me molesta profundamente ver en mi industria o en la sociedad?
+   > Lucha de poder entre hombres y mujeres, pensando que somos enemigos cuando juntos somos pilares familiares. Escuchar gente diciéndole a otros que se divorcien o que no tengan hijos. Pienso que hombres y mujeres deberíamos hacernos responsables cada uno de nuestra parte.
 3. ¿Qué principios jamás quisiera traicionar, sin importar el contexto?
+   > Valores familiares de lealtad y unión.
 4. ¿Qué quiero que la gente perciba detrás de cada mensaje que publico?
+   > Que en ellos está el poder de crear el hogar de sus sueños, la familia de sus sueños, la relación de sus sueños cuando comienzan en ellos mismos, en su cuerpo, su mentalidad, su seguridad y confianza, invirtiendo tiempo en ellos. Que sin importar los retos es posible mejorar la realidad que se vive en el presente por un bien futuro.
 
 ## C. Valor de transformación
 1. ¿Mi transformación da estatus, tiempo, dinero o calidad de vida?
+   > Siento que da tiempo, calidad de vida y en parte estatus, porque el hombre crece ante otros hombres cuando se vuelve un proveedor y protector de su hogar, y la mujer crece en estatus cuando se puede enfocar en ella, su bienestar y en poner firmes valores en su familia.
 2. ¿Por qué vale más que el dinero?
 3. ¿Cuánto vale esa transformación? (tiempo, dinero o sufrimiento que ahorra)
 4. Resúmelo en una frase:
@@ -99,6 +104,19 @@ Preguntas de apoyo: ¿Esto de verdad me representa con profundidad? ¿Podría ha
 3. **Producto o servicio en tendencia:** ¿Qué puedo ofrecer que haga que la gente se sienta bien o contenta, quiera presumirlo y cada vez más personas lo quieran consumir?
 4. **Alta demanda de mercado:** ¿Qué puedo ofrecer que cada vez más personas nuevas consuman, que millones en el mundo quieran y necesiten, y que hoy se busque y se compre?
 5. **Todavía poca penetración de mercado:** ¿Qué puedo ofrecer que mucha más gente todavía no conoce, que se está apenas enterando, y que pocas personas consumen todavía?
+
+## K. Mapea los dolores y deseos detrás de cada pilar (ejercicio central del reto)
+Responder por cada pilar: Vida en orden · Me elijo · Fin del ciclo.
+1. ¿Qué le duele a esta audiencia? (¿Qué problema vive cotidianamente? ¿Qué le frustra y le cuesta resolver? ¿Qué le genera miedo, ansiedad o tensión? ¿Qué siente que no puede controlar?)
+2. ¿Qué desea profundamente? (¿Qué quiere lograr o sentir? ¿Qué quiere recuperar o evitar? ¿Qué tipo de vida, resultado o identidad desea construir?)
+3. ¿Qué conversación necesita escuchar? (¿Qué verdad necesita entender ahora? ¿Qué error necesita dejar atrás? ¿Qué esperanza necesita recuperar?)
+"Tu audiencia no sigue pilares. Sigue esperanza, alivio, claridad y transformación."
+
+## L. Las preguntas más poderosas
+1. ¿Qué conversación vine a liderar en mi mercado?
+2. ¿Qué territorio quiero construir a largo plazo?
+3. ¿Qué quiero que la gente piense cuando piense en mí?
+"Tu línea editorial es el punto donde tu verdad se encuentra con la necesidad real de otros."
 
 ## J. Pilar → persona → dolor → deseo → transformación (diapositiva del reto)
 Por cada pilar: Pilar de valor (propuesta central y enfoque) → Tipo de persona (audiencia ideal y rasgos) → Dolor profundo (problema emocional o práctico) → Deseo real (resultado o anhelo concreto) → Transformación (estado esperado tras el cambio).
