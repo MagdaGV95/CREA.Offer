@@ -32,24 +32,30 @@ Estas preguntas las responde **Magda directamente, con sus palabras**. Escribe s
 2. ¿Por qué vale más que el dinero? / 3. ¿Cuánto vale esa transformación? (respondidas juntas)
    > Se intercambia tiempo por dinero. Puedes acelerar el proceso de conexión contigo mismo, con otros e incluso con los hijos porque ya atravesé ese camino; incluso aunque no tengo hijos, esto me funciona con niños de diferentes nacionalidades y edades, porque comparten en común ser seres humanos que buscan conexión, cercanía, guía. Con fundamentos pedagógicos y en neurociencia. Cuando un matrimonio decide crecer su familia con la llegada de un hijo, cambia por completo su vida; algo que soñaban y anhelaban puede ser algo retador sin las herramientas correctas. Con estrategia y herramientas pueden tener comunicación, conexión y estructura que acompañe sus rutinas familiares diarias. El adulto que lidera dirige la atención a lo importante, muestra cómo se ve y se vive el amor, cómo se repara, cómo se construye, cómo te levantas, cómo te enfrentas a desafíos, cómo vuelves a intentarlo una vez más, cómo creer en ti. El hogar se construye con los adultos a cargo, con su liderazgo.
 4. Resúmelo en una frase:
+   > El hogar que sueñas comienza contigo.
 5. Resúmelo en una palabra:
+   > Liderazgo.
 
 ## D. Los 4 filtros (elige 5 a 7 temas candidatos)
 Preguntas de apoyo: ¿Esto de verdad me representa con profundidad? ¿Podría hablar de esto durante años sin agotarme? ¿Tiene suficiente profundidad temática? ¿Se conecta con una tensión humana real? ¿Fortalece la percepción que quiero construir? ¿Ayuda genuinamente a alguien?
 
 | Tema candidato | Profundidad (Alta/Media/Baja) | Utilidad real (Alta/Media/Baja) | Fertilidad editorial (Alta/Media/Baja) | Identidad pública (Sí/No) |
 |---|---|---|---|---|
-| 1. | | | | |
-| 2. | | | | |
-| 3. | | | | |
-| 4. | | | | |
-| 5. | | | | |
-| 6. | | | | |
-| 7. | | | | |
+| 1. Liderazgo parental | Alta | Alta | Alta | Sí |
+| 2. Desarrollo personal | Alta | Alta | Alta | Sí |
+| 3. Matrimonio | Alta | Alta | Alta | Sí |
+| 4. Educación infantil (0–6 años) | Alta | Alta | Alta | Sí |
+| 5. Potencial humano | Alta | Media | Media | Sí |
+| 6. Familia | Alta | Media | Alta | Sí |
+| 7. Amor propio | Media-Alta | Alta | Media | Sí |
+Temas elegidos por Magda (5 dic 2026). Calificación propuesta por Claude a petición de Magda; Magda la valida.
+Lectura: 5 (potencial humano) y 6 (familia) son paraguas amplios, mejor como territorio general que como pilar; 7 (amor propio) vive dentro de desarrollo personal. Agrupación: Educación infantil + Liderazgo parental (Vida en orden) · Desarrollo personal + Amor propio + Potencial humano (Me elijo) · Matrimonio + Familia (Fin del ciclo). Palabra que los une: Liderazgo.
 
 ## E. Identifica tu línea editorial (15)
 1. ¿Qué temas me importan tanto que podría hablar de ellos durante años sin cansarme?
+   > De la familia, del desarrollo personal.
 2. ¿Qué problemas, conversaciones o transformaciones me obsesiona entender, resolver o enseñar?
+   > Acerca del comportamiento humano, tanto en niños como en adultos, el aprendizaje, la plasticidad.
 3. ¿Qué temas están profundamente conectados con mi historia, mis aprendizajes y mi experiencia de vida?
 4. ¿Qué valores sostienen mi forma de pensar, comunicar y servir?
 5. ¿Qué ideas, principios o verdades quisiera repetir públicamente una y otra vez?
