@@ -71,10 +71,15 @@ Lectura: 5 (potencial humano) y 6 (familia) son paraguas amplios, mejor como ter
 7. ¿Qué tipo de transformación me emociona más provocar en otras personas?
    > La percepción de uno mismo y el impacto que trae en su familia: al romper ese patrón, los demás no pueden percibirte igual y la estructura comienza a cambiar.
 8. ¿Qué temas me representan de verdad y cuáles solo me parecen interesantes pero no centrales?
+   > Desarrollo personal, matrimonio, liderazgo para formar una familia.
 9. ¿Qué conversación quiero liderar en mi industria, comunidad o audiencia?
+   > El hogar que sueñas comienza contigo.
 10. ¿Qué 3 territorios de valor podrían sostener mi marca personal, mi contenido y mis productos?
+   > Educación infantil (es mi profesión y espero formar una familia en algunos años mientras me preparo), matrimonio y liderazgo parental.
 11. ¿Qué temas conectan mejor con la persona en la que me he convertido y con la persona que quiero seguir siendo?
+   > La familia, el matrimonio, ser la mejor versión.
 12. ¿Qué quiero que la gente piense cuando piense en mí o en mi marca?
+   > Yo también puedo, si ella pudo yo también. Yo quiero… y lo voy a lograr. ¡Voy a intentar hacer eso! ¿Es así de fácil? Lo haré.
 13. ¿Sobre qué temas tengo suficiente profundidad para crear contenido, podcast, eventos, libros y ofertas?
 14. ¿Qué temas sí fortalecen mi posicionamiento y cuáles lo diluyen o me dispersan?
 15. Si tuviera que resumir mi línea editorial en una sola frase, ¿qué conversación central diría que vine a construir?
