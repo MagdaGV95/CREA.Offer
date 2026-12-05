@@ -1,4 +1,5 @@
-# Pendientes (to do) — actualizado 28 nov 2026
+# Pendientes (to do) — actualizado 5 dic 2026
+> Ventana de precio vigente: **Diciembre, 3–19 dic: 947 USD o 3 × 335**. Próximas clases gratuitas: miércoles 9 y 16 dic. Clase oculta: martes 8 dic.
 Enfoque actual: **oferta de padres** (`padres-crea/`). Oferta de mujeres en pausa (`oferta/`).
 
 ## 🔴 Urgente (preventa abierta: Black Friday 27–29 nov)
@@ -6,10 +7,12 @@ Enfoque actual: **oferta de padres** (`padres-crea/`). Oferta de mujeres en paus
 - [ ] Publicar en 2clicks: registro, confirmación, sales page, purchase, thank you y delivery (`padres-crea/paginas/`).
 - [ ] Links de pago por ventana de precio (Stripe, PayPal, Mercado Pago) y cambiar el botón en cada fecha: 30 nov, 3 dic, 20 dic, 27 dic, 11 ene.
 - [ ] Automatizar la secuencia de correos y WhatsApp de la clase (fecha de la próxima clase: miércoles 2 dic, 9 pm NY).
-- [ ] Terminar la presentación de venta: diapositivas de lo que reciben, bonos, precio, garantía, para quién es, inscripción y preguntas (https://claude.ai/artifact/CzsTGMPxVomZMqKRac8dgz).
+- [ ] Terminar la presentación de venta aplicando **las 9 conversaciones del evento de conversión** (ver `padres-crea/10-notas-reto-legacy.md`): diapositivas de lo que reciben, bonos, precio, garantía, para quién es, inscripción y preguntas (https://claude.ai/artifact/CzsTGMPxVomZMqKRac8dgz).
 - [ ] Completar enlaces en los textos: clase (Zoom u otra), grupo de WhatsApp, correo de contacto, descargas de regalos.
 
 ## 🟡 Esta semana
+- [ ] Recibir de Magda la información que falta del reto (9 conversaciones completas: 3 secretos del prospecto y 3 reacciones de confianza) y aplicarla.
+- [ ] Completar: dolor real actual, freno principal, referentes de crianza y visión a 5 años (`padres-crea/08` y `09`).
 - [ ] **Reto de contenido** (Magda lo compartirá): desarrollarlo con las 4 etapas del contenido — Planifica · Graba · Perfecciona · Publica.
 - [ ] Plan de contenido orgánico en los 3 pilares (Vida en orden · Me elijo · Fin del ciclo) que lleve a la clase de cada miércoles.
 - [x] Pirámide de identidad editorial → `padres-crea/06-piramide-identidad-editorial.md` (revisar con Magda).
