@@ -81,12 +81,17 @@ Lectura: 5 (potencial humano) y 6 (familia) son paraguas amplios, mejor como ter
 12. ¿Qué quiero que la gente piense cuando piense en mí o en mi marca?
    > Yo también puedo, si ella pudo yo también. Yo quiero… y lo voy a lograr. ¡Voy a intentar hacer eso! ¿Es así de fácil? Lo haré.
 13. ¿Sobre qué temas tengo suficiente profundidad para crear contenido, podcast, eventos, libros y ofertas?
+   > Educación infantil. Mi experiencia como cuidadora. La persona correcta para liderar las infancias. Herramientas, estrategias, estructura y contexto que me ayudan a generar los ambientes para que fluyan las rutinas en los niños pequeños. La importancia del matrimonio como pilar familiar. El hombre y la mujer como aliados.
 14. ¿Qué temas sí fortalecen mi posicionamiento y cuáles lo diluyen o me dispersan?
+   > Mmm, no estoy segura. Pienso que el liderazgo fortalece lo que sé de educación infantil; el matrimonio me conecta con personas que están en ese lugar formando familia o con las personas que aún no saben si dar el paso o no.
 15. Si tuviera que resumir mi línea editorial en una sola frase, ¿qué conversación central diría que vine a construir?
+   > El hogar que sueñas comienza contigo.
 
 ## F. Identifica quién es tu cliente ideal (15)
 1. ¿Qué tipo de persona está más preparada para valorar y comprar lo que yo vendo?
+   > Padres US hispanics, de preferencia primerizos, que quieran una mentora que les facilite, los guíe y les muestre estrategias con su acompañamiento para el cuidado de los seres que crearon con el amor de consumar su matrimonio.
 2. ¿En qué etapa de vida, negocio o transformación se encuentra esa persona?
+   > Están en matrimonio, con su primer o segundo hijo, con ánimos de aprender cómo acompañarlos en su desarrollo, o quizás se encuentran en los berrinches, donde necesitan apoyo con la comunicación, rutinas y transiciones para que los días y noches fluyan con más calma.
 3. ¿Qué responsabilidades, presiones o metas carga hoy?
 4. ¿Qué está intentando construir, resolver o cambiar en este momento de su vida?
 5. ¿Qué problema tiene hoy que sí estaría dispuesta a pagar por resolver?
@@ -147,6 +152,11 @@ Valores + Pilares de valor + Dolores y deseos + Transformación = Línea editori
 - **La conversación que lidero:** La conversación que quiero liderar públicamente es: ______.
 - **La transformación que represento:** A través de mi contenido y productos, quiero ayudar a mi audiencia a: ______.
 Validar: ¿Esto me representa de verdad y se entiende claramente lo que sostengo? ¿Conecta con una audiencia real y con dolores concretos? ¿Tiene suficiente profundidad para generar contenido, podcast, libros, eventos y productos? ¿Me da dirección real para construir una marca más clara y más poderosa?
+
+## O. El mejor proceso para un éxito rotundo en Legacy
+1. **Identifica en dónde estás.** Ejercicio: ¿Qué sí tengo? Revisa tus recursos, tu potencial y tu punto de partida.
+2. **Identifica a dónde quieres llegar.** Visión → Meta AMARTE: Amor, Medible, Alcanzable, Relevante, Tiempo, Específico.
+3. **Identifica qué necesitas para llegar ahí.** Define qué tiene que pasar, cómo sabrás que llegaste y qué acciones hacer.
 
 ## J. Pilar → persona → dolor → deseo → transformación (diapositiva del reto)
 Por cada pilar: Pilar de valor (propuesta central y enfoque) → Tipo de persona (audiencia ideal y rasgos) → Dolor profundo (problema emocional o práctico) → Deseo real (resultado o anhelo concreto) → Transformación (estado esperado tras el cambio).
