@@ -1,4 +1,5 @@
 # Narrativa de heroína, valor de transformación y 4 filtros (reto Legacy) — 5 dic 2026
+> ⚠️ Borrador de Claude como referencia. Las respuestas oficiales del reto las escribe Magda en `padres-crea/12-cuaderno-respuestas-magda.md`.
 
 ## Decisiones de Magda
 - **"Hogar en Armonía" queda descartado.** Nombre de la Oferta 1 por definir (en todos los archivos: [NOMBRE DE LA OFERTA 1]).

@@ -1,0 +1,103 @@
+# Cuaderno de respuestas — Reto "Define tu marca personal" (Legacy) — para que responda Magda
+Estas preguntas las responde **Magda directamente, con sus palabras**. Escribe sin filtros: no pienses en estrategia, en verte bien ni en qué vende. Busca material real.
+(Los borradores que preparó Claude en otros archivos son solo referencia, no son tus respuestas.)
+
+---
+
+## A. Detecta los temas que ya viven dentro de ti
+1. ¿Qué temas me importan de verdad y qué conversaciones disfruto tener una y otra vez?
+2. ¿Qué problemas humanos, sociales, emocionales o profesionales me llaman la atención?
+3. ¿Qué temas investigo incluso cuando nadie me lo pide y qué me gustaría que más personas entendieran?
+4. ¿Qué he vivido que me hizo pensar diferente y qué errores podría ayudar a otros a evitar?
+5. ¿Qué me hubiera gustado aprender antes y qué siento que podría enseñar con claridad hoy?
+
+## B. Tus valores
+1. ¿Qué cosas considero verdaderamente importantes en la vida y en mi trabajo?
+2. ¿Qué me molesta profundamente ver en mi industria o en la sociedad?
+3. ¿Qué principios jamás quisiera traicionar, sin importar el contexto?
+4. ¿Qué quiero que la gente perciba detrás de cada mensaje que publico?
+
+## C. Valor de transformación
+1. ¿Mi transformación da estatus, tiempo, dinero o calidad de vida?
+2. ¿Por qué vale más que el dinero?
+3. ¿Cuánto vale esa transformación? (tiempo, dinero o sufrimiento que ahorra)
+4. Resúmelo en una frase:
+5. Resúmelo en una palabra:
+
+## D. Los 4 filtros (elige 5 a 7 temas candidatos)
+Preguntas de apoyo: ¿Esto de verdad me representa con profundidad? ¿Podría hablar de esto durante años sin agotarme? ¿Tiene suficiente profundidad temática? ¿Se conecta con una tensión humana real? ¿Fortalece la percepción que quiero construir? ¿Ayuda genuinamente a alguien?
+
+| Tema candidato | Profundidad (Alta/Media/Baja) | Utilidad real (Alta/Media/Baja) | Fertilidad editorial (Alta/Media/Baja) | Identidad pública (Sí/No) |
+|---|---|---|---|---|
+| 1. | | | | |
+| 2. | | | | |
+| 3. | | | | |
+| 4. | | | | |
+| 5. | | | | |
+| 6. | | | | |
+| 7. | | | | |
+
+## E. Identifica tu línea editorial (15)
+1. ¿Qué temas me importan tanto que podría hablar de ellos durante años sin cansarme?
+2. ¿Qué problemas, conversaciones o transformaciones me obsesiona entender, resolver o enseñar?
+3. ¿Qué temas están profundamente conectados con mi historia, mis aprendizajes y mi experiencia de vida?
+4. ¿Qué valores sostienen mi forma de pensar, comunicar y servir?
+5. ¿Qué ideas, principios o verdades quisiera repetir públicamente una y otra vez?
+6. ¿Qué cosas me duele ver que la gente haga mal, ignore o no comprenda?
+7. ¿Qué tipo de transformación me emociona más provocar en otras personas?
+8. ¿Qué temas me representan de verdad y cuáles solo me parecen interesantes pero no centrales?
+9. ¿Qué conversación quiero liderar en mi industria, comunidad o audiencia?
+10. ¿Qué 3 territorios de valor podrían sostener mi marca personal, mi contenido y mis productos?
+11. ¿Qué temas conectan mejor con la persona en la que me he convertido y con la persona que quiero seguir siendo?
+12. ¿Qué quiero que la gente piense cuando piense en mí o en mi marca?
+13. ¿Sobre qué temas tengo suficiente profundidad para crear contenido, podcast, eventos, libros y ofertas?
+14. ¿Qué temas sí fortalecen mi posicionamiento y cuáles lo diluyen o me dispersan?
+15. Si tuviera que resumir mi línea editorial en una sola frase, ¿qué conversación central diría que vine a construir?
+
+## F. Identifica quién es tu cliente ideal (15)
+1. ¿Qué tipo de persona está más preparada para valorar y comprar lo que yo vendo?
+2. ¿En qué etapa de vida, negocio o transformación se encuentra esa persona?
+3. ¿Qué responsabilidades, presiones o metas carga hoy?
+4. ¿Qué está intentando construir, resolver o cambiar en este momento de su vida?
+5. ¿Qué problema tiene hoy que sí estaría dispuesta a pagar por resolver?
+6. ¿Qué tan consciente es de su problema y qué tan urgente lo siente?
+7. ¿Qué tipo de resultados ya intentó conseguir sin éxito?
+8. ¿Qué tipo de soluciones ya probó y por qué no le funcionaron?
+9. ¿Qué tendría que pasar para que diga: "ya no quiero seguir así, necesito ayuda"?
+10. ¿Qué tipo de lenguaje, tono y estilo de comunicación la harían sentir vista y comprendida?
+11. ¿Qué clase de autoridad respeta y en qué tipo de guía sí confiaría?
+12. ¿Qué objeciones, resistencias o miedos podrían impedirle comprarme?
+13. ¿Qué transformación valoraría tanto que justificaría invertir tiempo, dinero y energía conmigo?
+14. ¿Qué versión de sí misma quiere convertirse en los próximos 6 a 12 meses?
+15. Si describiera a mi cliente ideal en una sola frase, ¿quién es, qué le duele y qué está tratando de lograr desesperadamente?
+
+## G. Identifica los dolores de tu audiencia según tu línea editorial (15)
+1. ¿Qué tipo de personas se sentirían naturalmente atraídas por los temas que yo quiero comunicar?
+2. ¿Qué les duele hoy a esas personas en las áreas donde yo tengo valor para aportar?
+3. ¿Qué frustraciones viven repetidamente relacionadas con mis pilares o temas centrales?
+4. ¿Qué les está costando tiempo, dinero, paz, claridad, resultados o dirección?
+5. ¿Qué problema admiten en voz alta y cuál sospecho que es el problema real más profundo?
+6. ¿Qué parte de su vida sienten desordenada, estancada o fuera de control?
+7. ¿Qué errores siguen cometiendo una y otra vez porque todavía no tienen claridad o estructura?
+8. ¿Qué miedo práctico o emocional las está frenando hoy?
+9. ¿Qué desean profundamente, pero todavía no saben cómo construir?
+10. ¿Qué conversación necesitan escuchar para sentir alivio, claridad o dirección?
+11. ¿Qué les da vergüenza reconocer sobre su situación actual?
+12. ¿Qué tipo de transformación están buscando realmente cuando consumen contenido como el mío?
+13. ¿Qué costo emocional, profesional o económico están pagando por no resolver este problema?
+14. ¿Qué pensamiento se repite en su mente cuando sienten que no avanzan?
+15. ¿Qué dolor, deseo o tensión humana hace que mi línea editorial pueda captar su atención de forma poderosa?
+
+## H. Zona prolífica
+1. **Mentalidad identificada:** ¿Qué necesitan las personas que yo les puedo dar o satisfacer? ¿Están dispuestas a pagar por ello (cuál es mi argumento)? ¿Es urgente?
+2. **Mercado significativo:** ¿Qué podría ofrecer que millares de personas necesitan, que miles ya cubren tal cual y por lo que la gente ya gasta millones?
+3. **Producto o servicio en tendencia:** ¿Qué puedo ofrecer que haga que la gente se sienta bien o contenta, quiera presumirlo y cada vez más personas lo quieran consumir?
+4. **Alta demanda de mercado:** ¿Qué puedo ofrecer que cada vez más personas nuevas consuman, que millones en el mundo quieran y necesiten, y que hoy se busque y se compre?
+5. **Todavía poca penetración de mercado:** ¿Qué puedo ofrecer que mucha más gente todavía no conoce, que se está apenas enterando, y que pocas personas consumen todavía?
+
+## I. Para completar después
+- Mi visión a 5 años:
+- Mi dolor actual con mis redes:
+- El freno que más siento:
+- Mis referentes de crianza:
+- El nombre de mi Oferta 1:

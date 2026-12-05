@@ -11,6 +11,7 @@ Enfoque actual: **oferta de padres** (`padres-crea/`). Oferta de mujeres en paus
 - [ ] Completar enlaces en los textos: clase (Zoom u otra), grupo de WhatsApp, correo de contacto, descargas de regalos.
 
 ## 🟡 Esta semana
+- [ ] Magda responde sus preguntas del reto en `padres-crea/12-cuaderno-respuestas-magda.md` (temas, valores, valor de transformación, 4 filtros, línea editorial, cliente ideal, dolores, zona prolífica).
 - [ ] Recibir de Magda la información que falta del reto (9 conversaciones completas: 3 secretos del prospecto y 3 reacciones de confianza) y aplicarla.
 - [ ] Completar: dolor real actual, freno principal, referentes de crianza y visión a 5 años (`padres-crea/08` y `09`).
 - [ ] **Reto de contenido** (Magda lo compartirá): desarrollarlo con las 4 etapas del contenido — Planifica · Graba · Perfecciona · Publica.

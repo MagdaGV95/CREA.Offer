@@ -1,4 +1,5 @@
 # Línea editorial — Guía COCOON / LEGACY (borrador de respuestas, 9 nov 2026)
+> ⚠️ Borrador de Claude como referencia. Las respuestas oficiales del reto las escribe Magda en `padres-crea/12-cuaderno-respuestas-magda.md`.
 
 Fuente: Google Doc "COCOON - LEGACY" (preguntas). Respuestas redactadas en primera persona a partir de todo lo que Magda ha compartido; **Magda debe revisarlas y ponerlas en sus palabras**.
 

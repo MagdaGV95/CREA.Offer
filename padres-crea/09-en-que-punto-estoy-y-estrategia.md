@@ -1,4 +1,5 @@
 # ¿En qué punto estoy? + Primera estrategia de contenido (reto) — 28 nov 2026
+> ⚠️ Borrador de Claude como referencia. Las respuestas oficiales del reto las escribe Magda en `padres-crea/12-cuaderno-respuestas-magda.md`.
 Borrador con lo que sé de Magda. Las partes marcadas con [confirmar] son suyas.
 
 ## 1. Define tu meta
