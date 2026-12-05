@@ -50,6 +50,10 @@ Preguntas de apoyo: ¿Esto de verdad me representa con profundidad? ¿Podría ha
 | 7. Amor propio | Media-Alta | Alta | Media | Sí |
 Temas elegidos por Magda (5 dic 2026). Calificación propuesta por Claude a petición de Magda; Magda la valida.
 Lectura: 5 (potencial humano) y 6 (familia) son paraguas amplios, mejor como territorio general que como pilar; 7 (amor propio) vive dentro de desarrollo personal. Agrupación: Educación infantil + Liderazgo parental (Vida en orden) · Desarrollo personal + Amor propio + Potencial humano (Me elijo) · Matrimonio + Familia (Fin del ciclo). Palabra que los une: Liderazgo.
+**Cómo funciona ("el que mucho abarca poco aprieta"):** 7 temas no pueden ser 7 pilares. Se ordenan en 3 niveles:
+- Territorio (paraguas de la marca): Familia y liderazgo → "el adulto que lidera su hogar".
+- 3 pilares (lo que se publica): Vida en orden (educación infantil + liderazgo parental) · Me elijo (desarrollo personal + amor propio + autoliderazgo) · Fin del ciclo (matrimonio + familia + romper patrones).
+- Lente experta (cómo lo explica, en todos los pilares): comportamiento humano, aprendizaje, plasticidad y metacognición → "el comportamiento se puede modificar".
 
 ## E. Identifica tu línea editorial (15)
 1. ¿Qué temas me importan tanto que podría hablar de ellos durante años sin cansarme?
@@ -57,10 +61,15 @@ Lectura: 5 (potencial humano) y 6 (familia) son paraguas amplios, mejor como ter
 2. ¿Qué problemas, conversaciones o transformaciones me obsesiona entender, resolver o enseñar?
    > Acerca del comportamiento humano, tanto en niños como en adultos, el aprendizaje, la plasticidad, la metacognición.
 3. ¿Qué temas están profundamente conectados con mi historia, mis aprendizajes y mi experiencia de vida?
+   > Historia de resiliencia después de un trauma, donde ejerzo el amor propio y autoliderazgo; mi matrimonio y mi familia son lo que me sostienen y me ayudan en esta transformación, son quienes me impulsan, pero entiendo que primero debo trabajarlo en mí para darles a ellos.
 4. ¿Qué valores sostienen mi forma de pensar, comunicar y servir?
+   > Lealtad, unión, amor.
 5. ¿Qué ideas, principios o verdades quisiera repetir públicamente una y otra vez?
+   > El hogar que sueñas comienza contigo. Pasos imperfectos que te acercan a tus sueños. No confundir diversión con destrucción. Más acciones, menos palabras. El comportamiento se puede modificar.
 6. ¿Qué cosas me duele ver que la gente haga mal, ignore o no comprenda?
+   > El poder de lo que hacen y sus palabras en los demás y en ellos mismos.
 7. ¿Qué tipo de transformación me emociona más provocar en otras personas?
+   > La percepción de uno mismo y el impacto que trae en su familia: al romper ese patrón, los demás no pueden percibirte igual y la estructura comienza a cambiar.
 8. ¿Qué temas me representan de verdad y cuáles solo me parecen interesantes pero no centrales?
 9. ¿Qué conversación quiero liderar en mi industria, comunidad o audiencia?
 10. ¿Qué 3 territorios de valor podrían sostener mi marca personal, mi contenido y mis productos?
