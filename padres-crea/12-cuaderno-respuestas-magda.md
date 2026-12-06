@@ -163,7 +163,7 @@ Lectura: 5 (potencial humano) y 6 (familia) son paraguas amplios, mejor como ter
 4. **Alta demanda de mercado:** ¿Qué ofrezco que cada vez más personas buscan y compran hoy?
    > Acompañamiento grupal o 1:1. Sentirse mejor en el rol como padres.
 5. **Todavía poca penetración de mercado:** ¿Qué ofrezco que mucha gente todavía no conoce o se está apenas enterando?
-   > El poder de las rutinas en niños pequeños, el uso de consignas cortas.
+   > El poder de las rutinas en niños pequeños, el uso de consignas cortas. Potty training, ejercicios fonoarticuladores y orofaciales, cómo leer cuentos apropiadamente.
 
 ## K. Mapea los dolores y deseos detrás de cada pilar (ejercicio central del reto)
 Responder por cada pilar: Vida en orden · Me elijo · Fin del ciclo.
@@ -193,16 +193,21 @@ Validar: ¿Esto me representa de verdad y se entiende claramente lo que sostengo
 2. **Identifica a dónde quieres llegar.** Visión → Meta AMARTE: Amor, Medible, Alcanzable, Relevante, Tiempo, Específico.
 3. **Identifica qué necesitas para llegar ahí.** Define qué tiene que pasar, cómo sabrás que llegaste y qué acciones hacer.
 
-## P. Encuentra tu Ikigai
+## P. Encuentra tu Ikigai ✅ (respondido por Magda, 6 dic 2026)
 1. ¿Qué me gusta? (pasión)
+   > Estar en familia, pasar tiempo en familia.
 2. ¿En qué soy buena? (talento)
+   > Enseñando; tengo mucha práctica y me formé en el ambiente escolar.
 3. ¿Qué necesitan los demás? (vocación / misión)
+   > Palabras de aliento, una voz amigable que les recuerde que pueden hacerlo, que son capaces, que la barra está tan alta como ellos la pongan; que cada vez que alguien les diga que no es posible, ellos lo desmientan y encuentren no una, ni diez, sino 20 o más formas en las que sí podrían hacerlo. Que transmitan eso a las personas que aman.
 4. ¿Por qué están dispuestos a pagar los demás? (trabajo)
+   > Por mi conocimiento en la primera infancia, mi conocimiento con niños de edad preescolar, mis estrategias en gestión educativa y gestión de tiempo; por mis conocimientos relacionando lo anterior con dinámicas en el hogar con niños pequeños desde recién nacidos; por mi conocimiento sobre sueño seguro, mi perspectiva sobre alimentación, mi perspectiva sobre el adulto que acompaña el desarrollo mediante su liderazgo personal.
 
 ## Q. Lo que aprendí y en qué tengo años de experiencia
 - ¿Qué me hubiera gustado aprender? ¿Qué me hubiera servido? ¿Qué me hubiera ahorrado dinero? ¿Qué me hubiera ahorrado tiempo?
 - ¿Cuáles son los procesos que tuve que seguir o aprender? ¿Cuáles puedo enseñar? ¿Cuáles puedo compartir? ¿Cuáles puedo mostrar?
 - ¿En qué tengo años de experiencia?
+  > 10 años de experiencia acompañando familias en el desarrollo de sus hijos pequeños.
 
 ## R. Análisis de mercado
 ¿Quién lo hace muy bien? (lista de 10 → el o la mejor) · ¿Qué hace bien? · ¿Por qué lo hace bien? · ¿Qué podría hacer mejor? · ¿Cuál es su distintivo? · ¿Qué los distingue de los demás? · ¿Cuál es su oferta (A, B, C)? · ¿Qué es lo que verdaderamente ofrece? (transformación) · ¿Por qué tiene tantos clientes? · ¿Qué lo distingue de sus competidores? (secret sauce)
