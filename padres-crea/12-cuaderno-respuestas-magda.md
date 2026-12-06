@@ -4,6 +4,29 @@ Estas preguntas las responde **Magda directamente, con sus palabras**. Escribe s
 
 ---
 
+# ✅ CHECKLIST DÍA 1 (reto Legacy) — estado al 6 dic 2026
+| Ejercicio del Día 1 | Estado | Dónde |
+|---|---|---|
+| ¿Qué es realmente una línea editorial? (4 preguntas) | ✅ cubierto con E9, E12, E14 y G | ver sección AA |
+| Valor de transformación (por qué vale más, cuánto vale, frase, palabra) | ✅ | C |
+| Preguntas para explorar tus valores (4) | ✅ | B |
+| Detecta los temas que ya viven dentro de ti (5) | ✅ | A |
+| Somete tus temas a los 4 filtros | ✅ | D |
+| Identifica tu línea editorial (15) | ✅ | E |
+| Mapea los dolores y deseos detrás de cada pilar (3 pilares × 3 bloques) | ⬜ pendiente | K |
+| Identifica los dolores de tu audiencia (15) | ✅ | G |
+| Cómo se empieza a formar una línea editorial real (3) | 🟡 respondido en E9, E10, E12 — confirmar | L |
+| Redacta tu primera versión de línea editorial | 🟡 borrador armado con sus palabras, falta validar | `14-resumen-linea-editorial.md` |
+| Análisis de mercado (referente 10X + aplícalo a ti + precio ideal) | ⬜ pendiente | R |
+| Identifica quién es tu cliente ideal (15) | ✅ | F |
+| D.E.F.I.N.E.S — 1 Define tu transformación (A → B) | 🟡 parcial (respuestas de cliente ideal); falta Punto A/B explícito | X / Z |
+| D.E.F.I.N.E.S — 2 Nicho y problema | ⬜ pendiente | Z |
+| D.E.F.I.N.E.S — 3 Promesa principal (Logra ___ en ___ sin ___) | ⬜ pendiente | Z |
+| D.E.F.I.N.E.S — 4 Objeciones de ejecución (4 preguntas) | ⬜ pendiente | Z |
+| D.E.F.I.N.E.S — 5 Elementos secundarios | 🟡 hay lista en la oferta; validar | Z |
+| D.E.F.I.N.E.S — 6 Estructura del método: C.R.E.A. | ✅ | Y |
+| D.E.F.I.N.E.S — 7 Sistema de contenido (módulos, orden, progreso, promesa, identidad, método, transformación, naming) | ⬜ pendiente | Z |
+
 ## A. Detecta los temas que ya viven dentro de ti ✅ (respondido por Magda, 5 dic 2026)
 1. ¿Qué temas me importan de verdad y qué conversaciones disfruto tener una y otra vez?
    > De familia, desarrollo personal, de matrimonio.
@@ -211,7 +234,8 @@ Validar: ¿Esto me representa de verdad y se entiende claramente lo que sostengo
 
 ## R. Análisis de mercado
 ¿Quién lo hace muy bien? (lista de 10 → el o la mejor) · ¿Qué hace bien? · ¿Por qué lo hace bien? · ¿Qué podría hacer mejor? · ¿Cuál es su distintivo? · ¿Qué los distingue de los demás? · ¿Cuál es su oferta (A, B, C)? · ¿Qué es lo que verdaderamente ofrece? (transformación) · ¿Por qué tiene tantos clientes? · ¿Qué lo distingue de sus competidores? (secret sauce)
-YO: ¿Cómo lo puedo hacer mejor? ¿Qué puedo modelar? ¿Qué tengo que evitar?
+YO: ¿Cómo lo puedo hacer mejor? ¿Qué puedo modelar sin copiar? ¿Qué tengo que evitar? ¿Cuál es mi precio ideal?
+Versión Día 1: ¿Quién es tu referente 10X? ¿Qué hace mejor? ¿Qué lo diferencia? ¿Cuál es su secret sauce?
 
 ## S. La gente solo compra transformación (estatus, dinero, salud, amor/felicidad) — Extra
 1. ¿Cuál es la principal transformación que ofrece mi oferta irresistible?
@@ -274,6 +298,28 @@ Escribe 5 temas específicos que JAMÁS publicarás porque no te posicionan estr
 ## Y. Nombre del método (línea editorial)
 Objetivo: dar identidad al contenido. Ejemplos del reto: Método C.R.E.A. · Sistema VENTA 360 · Framework IMPACT.
 - Mi método: **CREA** (Conexión, Rutinas, Estructura, Autonomía) — ✅ se queda tal cual (decisión de Magda, 6 dic 2026).
+
+## AA. ¿Qué es realmente una línea editorial? (Día 1)
+1. ¿Qué represento realmente y de qué quiero ser recordada? → ver E12 y S4.
+2. ¿Qué conversación quiero liderar públicamente? → E9: "El hogar que sueñas comienza contigo."
+3. ¿Qué tipo de problemas me interesa ayudar a resolver? → G y E2.
+4. ¿Qué temas sí fortalecen mi marca y cuáles la diluyen? → E14 y V (NO editorial).
+
+## Z. Estructura tu primer curso: Método D.E.F.I.N.E.S (Día 1)
+1. **Define tu transformación (Punto A → Punto B):** ver X.
+2. **Elige tu nicho y problema:**
+   - Nicho:
+   - Problema:
+3. **Formula tu promesa principal.** Fórmula: Logra ______ en ______ sin ______. (Ejemplo del reto: "Pierde 5 kg en 30 días sin dejar de comer lo que te gusta".)
+   - Mi promesa:
+4. **Identifica objeciones del cliente** (bloqueos de ejecución, no de compra: miedos, dudas, falta de habilidades, confusión, creencias limitantes).
+   - ¿Qué podría hacer que mi alumno abandone?
+   - ¿Qué no sabe hacer hoy?
+   - ¿Qué le da miedo?
+   - ¿Qué cree que NO puede lograr?
+5. **Nutre elementos secundarios** (plantillas, checklists, manuales…). Ya en la oferta: guía "Qué esperar a cada edad", kit de consignas, ritual de la comida, rutinas visuales. ¿Algo más?
+6. **Estructura del método: C.R.E.A.** — Conexión · Rutinas · Estructura · Autonomía.
+7. **Sistema de contenido:** cómo conviertes tu método en módulos y clases fáciles de seguir — módulos claros · orden lógico · progreso · promesa · identidad · método · transformación · naming.
 
 ## J. Pilar → persona → dolor → deseo → transformación (diapositiva del reto)
 Por cada pilar: Pilar de valor (propuesta central y enfoque) → Tipo de persona (audiencia ideal y rasgos) → Dolor profundo (problema emocional o práctico) → Deseo real (resultado o anhelo concreto) → Transformación (estado esperado tras el cambio).
