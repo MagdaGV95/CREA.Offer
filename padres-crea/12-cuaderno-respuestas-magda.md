@@ -133,10 +133,15 @@ Lectura: 5 (potencial humano) y 6 (familia) son paraguas amplios, mejor como ter
 6. ¿Qué parte de su vida sienten desordenada, estancada o fuera de control?
    > Su vida personal y familiar. Al tomarles tanto tiempo en resistencia y sin tener la metodología correcta, invierten tanto tiempo en ello que dejan de tener tiempo para su pareja y para ellos mismos; y aunque invierten mucho tiempo en sus hijos, no tienen los resultados que buscan: mantener conexión con ellos dándoles progresivamente autonomía para que tengan la oportunidad de hacer cosas por sí mismos, afrontándose a retos adecuados a su edad.
 7. ¿Qué errores siguen cometiendo una y otra vez porque todavía no tienen claridad o estructura?
+   > Les hablan desde lejos, usan oraciones muy largas, tienen prisa al no gestionar el tiempo, dan más de dos instrucciones a la vez.
 8. ¿Qué miedo práctico o emocional las está frenando hoy?
+   > Miedo a traumarlos, miedo a equivocarse, miedo a repetir lo que hicieron sus propios padres con ellos; sentirse mal o con culpa.
 9. ¿Qué desean profundamente, pero todavía no saben cómo construir?
+   > Una relación de confianza y seguridad con una fuerte conexión con sus hijos, donde los ayudan y los guían en su desarrollo, y ellos como padres actúan con autoridad sin miedo, tienen seguridad en su rol y ven resultados de cómo sus hijos avanzan progresivamente en sus hitos del desarrollo con autonomía progresiva y curiosidad.
 10. ¿Qué conversación necesitan escuchar para sentir alivio, claridad o dirección?
+   > Que han hecho lo mejor posible con el conocimiento y las herramientas que tienen, que han hecho lo mejor posible desde el amor que sienten por sus hijos, y saben que podrían ayudarlos más; por lo cual aceptan ponerse en modo aprendiz y darse el permiso de dejarse mentorear por una profesional, para tener la claridad paso a paso para lograr un hogar en calma.
 11. ¿Qué les da vergüenza reconocer sobre su situación actual?
+   > Que no lo saben todo, que no son expertos; piensan que pedir ayuda está mal; les cuesta pedir y recibir.
 12. ¿Qué tipo de transformación están buscando realmente cuando consumen contenido como el mío?
 13. ¿Qué costo emocional, profesional o económico están pagando por no resolver este problema?
 14. ¿Qué pensamiento se repite en su mente cuando sienten que no avanzan?

@@ -28,3 +28,15 @@ Magda empezó a compartir información para construir más adelante la presentac
 
 ## Pendiente (cuando Magda lo pida)
 Construir la presentación de venta completa (9 conversaciones) y los módulos del programa con D.E.F.I.N.E.S y el mapa inverso.
+
+## Ejercicio: creación de módulos (reto)
+- Paso 1: a cada paso previo del mapa de transformación inversa ponerle título de fase.
+- Paso 2: para cada etapa: ¿Qué debe aprender aquí? ¿Qué debe hacer? ¿Qué resultado obtiene?
+- Plantilla — Módulo X: Objetivo · Contenido · Resultado.
+
+## Más respuestas de Magda útiles para la presentación (dolores 7–11)
+- Errores que repiten: hablarles desde lejos, oraciones muy largas, prisa por no gestionar el tiempo, más de dos instrucciones a la vez.
+- Miedos: traumarlos, equivocarse, repetir lo que hicieron sus padres, culpa.
+- Deseo profundo: relación de confianza y seguridad, autoridad sin miedo, seguridad en su rol, hijos que avanzan en sus hitos con autonomía progresiva y curiosidad.
+- Conversación de alivio: "has hecho lo mejor posible con lo que tenías y desde el amor; ahora date permiso de ser aprendiz y dejarte mentorear para tener claridad paso a paso hacia un hogar en calma".
+- Vergüenza: no saberlo todo, no ser expertos, creer que pedir ayuda está mal, les cuesta pedir y recibir.
