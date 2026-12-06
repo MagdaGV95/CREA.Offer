@@ -123,10 +123,15 @@ Lectura: 5 (potencial humano) y 6 (familia) son paraguas amplios, mejor como ter
 1. ¿Qué tipo de personas se sentirían naturalmente atraídas por los temas que yo quiero comunicar?
    > Padres primerizos.
 2. ¿Qué les duele hoy a esas personas en las áreas donde yo tengo valor para aportar?
+   > Sienten que no ayudan a sus hijos como deberían, que podrían hacerlo mejor; tienen miedo a equivocarse, a repetir como ellos aprendieron, a traumar a sus hijos. Y pierden enfoque. Pierden tiempo porque también se dejan de lado a sí mismos.
 3. ¿Qué frustraciones viven repetidamente relacionadas con mis pilares o temas centrales?
+   > Que el niño no escuche, que sea una lucha incluso física con la resistencia del niño al seguir una rutina: durante cambios de pañales, tiempos de juego, transiciones, en lugares públicos, etc.
 4. ¿Qué les está costando tiempo, dinero, paz, claridad, resultados o dirección?
+   > Los niños crecen muy rápido y se pierde tiempo y conexión con ellos cuando no se les guía con claridad para que tengan seguridad y confianza sobre el siguiente paso que van a dar, y de esta manera fluya sin afectar el vínculo, sin forzar.
 5. ¿Qué problema admiten en voz alta y cuál sospecho que es el problema real más profundo?
+   > Los padres saben que no son expertos, saben que es su primer bebé, que es una nueva experiencia, y que lo que saben o lo que aprendieron de cómo sus padres los educaron a ellos pudiera ser un camino, pero buscan dar mejores tratos y oportunidades a sus hijos.
 6. ¿Qué parte de su vida sienten desordenada, estancada o fuera de control?
+   > Su vida personal y familiar. Al tomarles tanto tiempo en resistencia y sin tener la metodología correcta, invierten tanto tiempo en ello que dejan de tener tiempo para su pareja y para ellos mismos; y aunque invierten mucho tiempo en sus hijos, no tienen los resultados que buscan: mantener conexión con ellos dándoles progresivamente autonomía para que tengan la oportunidad de hacer cosas por sí mismos, afrontándose a retos adecuados a su edad.
 7. ¿Qué errores siguen cometiendo una y otra vez porque todavía no tienen claridad o estructura?
 8. ¿Qué miedo práctico o emocional las está frenando hoy?
 9. ¿Qué desean profundamente, pero todavía no saben cómo construir?
@@ -205,6 +210,26 @@ Camino: inconsciente → consciente de la necesidad → encontrar solución → 
 3. ¿Qué no me gusta de la vida?
 4. ¿Cuál es mi mayor miedo?
 5. ¿Cuál es mi sueño más grande?
+
+## V. Define tu NO editorial (5 minutos)
+Escribe 5 temas específicos que JAMÁS publicarás porque no te posicionan estratégicamente ni generan conversión real.
+1.
+2.
+3.
+4.
+5.
+
+## W. Repetición con propósito
+"Cuando la gente repite tu frase, ya está lista para comprar." Crea tu propio vocabulario: frases propias y memorables · símbolos reconocibles · "enemigos" claramente definidos · visión clara del futuro.
+- Mis frases:
+- Mis símbolos:
+- Mis "enemigos" (lo que combato, no personas):
+- Mi visión del futuro:
+
+## X. Define tu transformación (Punto A → Punto B) y mapa de transformación inversa
+- Punto A — Mi cliente está en… ¿Cuál es su dolor? ¿Qué quiere cambiar? ¿De qué está harto?
+- Punto B — Resultado final concreto: ¿Cómo se ve? ¿Cómo se siente? ¿En quién se transforma?
+- Mapa inverso: 1) Resultado final de mi curso: ___ 2) ¿Qué tiene que pasar justo antes? ___ 3) Sigue retrocediendo hasta el inicio (resultado final + paso previo + paso previo… = punto de inicio). Las etapas se vuelven las fases/módulos.
 
 ## J. Pilar → persona → dolor → deseo → transformación (diapositiva del reto)
 Por cada pilar: Pilar de valor (propuesta central y enfoque) → Tipo de persona (audiencia ideal y rasgos) → Dolor profundo (problema emocional o práctico) → Deseo real (resultado o anhelo concreto) → Transformación (estado esperado tras el cambio).

@@ -1,0 +1,30 @@
+# Insumos para la presentación de venta y los módulos (Oferta 1 padres) — 6 dic 2026
+Magda empezó a compartir información para construir más adelante la presentación de venta y sus módulos. Aquí se junta todo.
+
+## Fuentes ya guardadas
+- 9 conversaciones del evento de conversión: `10-notas-reto-legacy.md`.
+- Respuestas de Magda (cliente ideal, dolores, transformación): `12-cuaderno-respuestas-magda.md`.
+- Presentación iniciada (a medias): https://claude.ai/artifact/CzsTGMPxVomZMqKRac8dgz
+- Oferta y bonos: `00-OFERTA-COMPLETA.md`, `04-oferta-irresistible-1.md` (nombre de la oferta por definir).
+
+## Método D.E.F.I.N.E.S (reto "Define tu marca personal") — para estructurar el producto
+01 Define tu transformación · 02 Elige tu nicho y problema · 03 Formula tu promesa principal · 04 Identifica objeciones del cliente · 05 Nutre elementos secundarios · 06 Estructura el método · 07 Sistema de contenido.
+"Tu curso no vende contenido → vende transformación."
+
+## Define tu transformación
+- Punto A (mi cliente está en…): dolor, lo que quiere cambiar, de qué está harto.
+- Punto B (resultado final concreto): cómo se ve, cómo se siente, en quién se transforma.
+- Mapa de transformación inversa: del resultado final hacia atrás, paso previo por paso previo, hasta el punto de inicio → esas etapas son las fases/módulos.
+
+## Lo que Magda ya respondió y alimenta la presentación
+- Cliente ideal: padre/madre (de preferencia primerizos, hispanos en EE. UU., casados, primer o segundo hijo) que quiere acompañar el desarrollo de sus hijos pero no sabe cómo.
+- Objeciones: no creerse capaz · miedo a repetir como aprendió · comenzar y luego abandonar.
+- Transformación deseada: recuperar tiempo, mayor conexión con sus hijos, seguridad y confianza en su rol.
+- En 6–12 meses: un padre que lidera con autoridad; sus hijos lo siguen; su pareja lo respeta y admira; fortaleza interior que se refleja afuera.
+- Punto de quiebre ("necesito ayuda"): agotamiento físico/emocional, hacerlo solo, baja energía, dolor de cuerpo, culpa, explota.
+- Ya probó: terapias, consejos de familia y amigos, reels e internet.
+- Confía en: quien lo valida, le explica de dónde viene y lo acompaña en el siguiente paso; años con familias y niños; profesional de la educación.
+- Tono: sencillo, cálido, empático.
+
+## Pendiente (cuando Magda lo pida)
+Construir la presentación de venta completa (9 conversaciones) y los módulos del programa con D.E.F.I.N.E.S y el mapa inverso.
