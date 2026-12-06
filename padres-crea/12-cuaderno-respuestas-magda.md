@@ -215,10 +215,15 @@ YO: ¿Cómo lo puedo hacer mejor? ¿Qué puedo modelar? ¿Qué tengo que evitar?
 
 ## S. La gente solo compra transformación (estatus, dinero, salud, amor/felicidad) — Extra
 1. ¿Cuál es la principal transformación que ofrece mi oferta irresistible?
+   > La seguridad a los padres de los pasos acertados que están dando, devolviéndoles confianza en su rol, con estrategias aplicables desde el primer día que pueden tener resultados positivos a largo plazo.
 2. En 1 o 2 palabras, ¿cuál es la principal transformación que va a recibir mi cliente?
+   > Cambio de mentalidad y comportamiento.
 3. ¿Cómo le explicaría a un niño de 7 años a qué me dedico o cómo ayudo a los demás?
+   > Ayudo a los padres a guiar a sus hijos pequeños a dar pasos acertados, mientras ambos construyen seguridad, confianza y un vínculo fuerte entre ellos.
 4. ¿Cómo me gustaría ser reconocida por mi carrera?
+   > Una mujer familiar, con experiencia y conocimiento profesional sobre la infancia, y una perspectiva real y personal sobre el impacto del liderazgo.
 5. ¿Cómo puedo explicar en qué soy experta? "Soy experta en…"
+   > Soy experta en educación infantil y liderazgo parental.
 6. ¿Cómo ayudo a las demás personas? "Te ayudo a…"
 
 ## T. Psicología del comprador

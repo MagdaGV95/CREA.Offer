@@ -47,3 +47,12 @@ Por módulo: ¿Qué podría impedir que el alumno avance? ¿Qué le faltaría sa
 ## Pensamientos que se repiten (dolores 14) — para la presentación
 "No sé si es lo correcto." "¿Lo estaré haciendo bien?" "¿Y si no funciona?" "No vale la pena intentarlo." "No creo poder hacerlo." "No tengo tiempo." "Mi hijo no escucha." "No quiero pegarle."
 Costo: agotamiento, dolor de cuerpo por hacerlo todo por ellos, estrés y frustración de criar solos.
+
+## Ejercicio: secuencia lógica final (reto)
+Objetivo: validar que en el curso sí hay una transformación. ¿El orden tiene sentido? ¿Un principiante puede seguirlo? ¿Hay saltos de conocimiento? ¿El resultado final es inevitable si siguen el proceso?
+
+## Transformación (respuestas de Magda, 6 dic)
+- Principal transformación: seguridad de que los pasos que dan son acertados; confianza en su rol; estrategias aplicables desde el primer día con resultados a largo plazo.
+- En 2 palabras: cambio de mentalidad y comportamiento.
+- A un niño de 7 años: "Ayudo a los padres a guiar a sus hijos pequeños a dar pasos acertados, mientras ambos construyen seguridad, confianza y un vínculo fuerte."
+- Soy experta en educación infantil y liderazgo parental.
