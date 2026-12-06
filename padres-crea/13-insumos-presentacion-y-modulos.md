@@ -40,3 +40,10 @@ Construir la presentación de venta completa (9 conversaciones) y los módulos d
 - Deseo profundo: relación de confianza y seguridad, autoridad sin miedo, seguridad en su rol, hijos que avanzan en sus hitos con autonomía progresiva y curiosidad.
 - Conversación de alivio: "has hecho lo mejor posible con lo que tenías y desde el amor; ahora date permiso de ser aprendiz y dejarte mentorear para tener claridad paso a paso hacia un hogar en calma".
 - Vergüenza: no saberlo todo, no ser expertos, creer que pedir ayuda está mal, les cuesta pedir y recibir.
+
+## Ejercicio: detección de vacíos (reto)
+Por módulo: ¿Qué podría impedir que el alumno avance? ¿Qué le faltaría saber? ¿Dónde podría rendirse? → agregar elementos secundarios (checklist, plantillas, manual de trabajo, etc.).
+
+## Pensamientos que se repiten (dolores 14) — para la presentación
+"No sé si es lo correcto." "¿Lo estaré haciendo bien?" "¿Y si no funciona?" "No vale la pena intentarlo." "No creo poder hacerlo." "No tengo tiempo." "Mi hijo no escucha." "No quiero pegarle."
+Costo: agotamiento, dolor de cuerpo por hacerlo todo por ellos, estrés y frustración de criar solos.

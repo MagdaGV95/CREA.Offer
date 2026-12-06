@@ -99,7 +99,7 @@ Lectura: 5 (potencial humano) y 6 (familia) son paraguas amplios, mejor como ter
 5. ¿Qué problema tiene hoy que sí estaría dispuesta a pagar por resolver?
    > Lidia con berrinches de sus hijos; su hijo llora y no sabe cómo ayudarlo; no logra regular su sueño. Siente que su hijo no lo escucha, que está cargando con todo.
 6. ¿Qué tan consciente es de su problema y qué tan urgente lo siente?
-   > Sabe que algo no está funcionando, siente que podría mejorar pero no sabe cómo hacerlo. Tiene el anhelo de que sus hijos puedan comunicarse con confianza y seguridad, que desarrollen autonomía progresivamente mientras ellos recuperan tiempo y energía. Quieren que sus hijos s… [Magda: termina esta frase]
+   > Sabe que algo no está funcionando, siente que podría mejorar pero no sabe cómo hacerlo. Tiene el anhelo de que sus hijos puedan comunicarse con confianza y seguridad, que desarrollen autonomía progresivamente mientras ellos recuperan tiempo y energía. Quieren que sus hijos sientan seguridad y confianza de estar cerca de ellos, de decirles lo que sienten sin juicios ni miedo. Quieren que desarrollen progresivamente autonomía con retos adecuados a su edad, no eliminando la frustración en sus vidas, sino dándoles una oportunidad de acompañamiento para que vean que es posible para ellos y realicen las conexiones neuronales de cuando ya aprendieron algo nuevo. Quieren que sus hijos sean autónomos y así, a la vez, ellos como padres recuperen tiempo personal y de pareja sin arriesgar el vínculo familiar.
 7. ¿Qué tipo de resultados ya intentó conseguir sin éxito?
    > Terapias, recursos de internet con reels, alguna estrategia que vio en internet. Escuchó consejos de amigos, familiares.
 8. ¿Qué tipo de soluciones ya probó y por qué no le funcionaron?
@@ -143,9 +143,13 @@ Lectura: 5 (potencial humano) y 6 (familia) son paraguas amplios, mejor como ter
 11. ¿Qué les da vergüenza reconocer sobre su situación actual?
    > Que no lo saben todo, que no son expertos; piensan que pedir ayuda está mal; les cuesta pedir y recibir.
 12. ¿Qué tipo de transformación están buscando realmente cuando consumen contenido como el mío?
+   > Liderazgo parental para guiar a sus hijos en su desarrollo de 0 a 6 años.
 13. ¿Qué costo emocional, profesional o económico están pagando por no resolver este problema?
+   > Sentirse cansados o agotados todo el tiempo, dolor de cuerpo de hacer todo por ellos, estrés y frustración de sentir que están criando solos, que sin ellos no se hacen las cosas.
 14. ¿Qué pensamiento se repite en su mente cuando sienten que no avanzan?
+   > "No sé si es lo correcto." "¿Lo estaré haciendo bien?" "¿Y si no funciona?" "No vienen los resultados." "No vale la pena intentarlo, no va a cambiar." "No creo poder hacerlo." "Es difícil, no tengo tiempo." "Mi hijo no escucha y no quiere hacerlo." "No quiero pegarle."
 15. ¿Qué dolor, deseo o tensión humana hace que mi línea editorial pueda captar su atención de forma poderosa?
+   > [Magda pidió ayuda; quiere que vaya orientado al dolor. Opciones propuestas en el chat del 6 dic, pendiente de que elija.]
 
 ## H. Zona prolífica
 1. **Mentalidad identificada:** ¿Qué necesitan las personas que yo les puedo dar o satisfacer? ¿Están dispuestas a pagar por ello (cuál es mi argumento)? ¿Es urgente?
