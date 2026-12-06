@@ -241,12 +241,13 @@ Camino: inconsciente → consciente de la necesidad → encontrar solución → 
 4. ¿Cuál es mi mayor miedo?
    > Fracturas familiares.
 5. ¿Cuál es mi sueño más grande?
+   > Construir una comunidad de familias inquebrantables, donde los padres actúan con seguridad y confianza en su rol; los niños crecen amados, con un vínculo fuerte para tener la confianza de hablar con sus padres sobre cualquier tema; son niños autónomos capaces de resolver retos de acuerdo a su edad, pero también de pedir ayuda a sus padres. Construimos una sociedad donde no hay odio, donde se comparten valores familiares y de unidad.
 
 ## V. Define tu NO editorial (5 minutos)
 Escribe 5 temas específicos que JAMÁS publicarás porque no te posicionan estratégicamente ni generan conversión real.
-1.
-2.
-3.
+1. Política o geopolítica.
+2. Criptomonedas.
+3. [Magda pidió más ideas; opciones en el chat del 6 dic]
 4.
 5.
 
@@ -255,6 +256,7 @@ Escribe 5 temas específicos que JAMÁS publicarás porque no te posicionan estr
 - Mis frases:
 - Mis símbolos:
 - Mis "enemigos" (lo que combato, no personas):
+  > La autoridad se ejerce con liderazgo, no con miedo. Sé la persona que sigan por admiración, no por obligación. Sé la persona en quien confían porque demostraste que cumples: más acción, menos palabras.
 - Mi visión del futuro:
 
 ## X. Define tu transformación (Punto A → Punto B) y mapa de transformación inversa
