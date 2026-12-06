@@ -264,7 +264,7 @@ Escribe 5 temas específicos que JAMÁS publicarás porque no te posicionan estr
 - Mis "enemigos" (lo que combato, no personas):
   > La autoridad se ejerce con liderazgo, no con miedo. Sé la persona que sigan por admiración, no por obligación. Sé la persona en quien confían porque demostraste que cumples: más acción, menos palabras.
 - Mi visión del futuro:
-  > Idea de Magda: que podamos salir con menos miedo, porque las personas que tenemos valores familiares los hemos puesto muy firmes, poniendo primero el diálogo antes que la violencia. (Redacción final pendiente; propuestas en el chat del 6 dic.)
+  > Idea de Magda: que podamos salir con menos miedo, porque las personas que tenemos valores familiares los hemos puesto muy firmes, poniendo primero el diálogo antes que la violencia. Es una visión personal, no para la bio: si se dedica a esto, sus futuros hijos podrán crecer con buenos amigos, buenos compañeros y un buen prospecto de pareja, a raíz de estos valores familiares.
 
 ## X. Define tu transformación (Punto A → Punto B) y mapa de transformación inversa
 - Punto A — Mi cliente está en… ¿Cuál es su dolor? ¿Qué quiere cambiar? ¿De qué está harto?
