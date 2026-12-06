@@ -225,6 +225,7 @@ YO: ¿Cómo lo puedo hacer mejor? ¿Qué puedo modelar? ¿Qué tengo que evitar?
 5. ¿Cómo puedo explicar en qué soy experta? "Soy experta en…"
    > Soy experta en educación infantil y liderazgo parental.
 6. ¿Cómo ayudo a las demás personas? "Te ayudo a…"
+   > Te ayudo a liderar tu hogar con confianza y seguridad en tu rol de padre/madre.
 
 ## T. Psicología del comprador
 ¿Quién es mi audiencia? · ¿Qué quieren lograr? (job to be done, de A a B: entre más larga la distancia, más dispuestos a pagar) · ¿Por qué ahora? · ¿Para qué quieren lograrlo?
@@ -232,9 +233,13 @@ Camino: inconsciente → consciente de la necesidad → encontrar solución → 
 
 ## U. Filosofía de marca (sé tú)
 1. ¿Quién soy (en fondo)?
+   > Soy mujer, soy hija, esposa, hermana y amiga que, al cambiar su mentalidad, mejoró su comportamiento para alcanzar los resultados que ha soñado. Tanto que construí la filosofía: el hogar que sueñas comienza contigo.
 2. ¿Qué me gusta de la vida?
+   > Compartir, amar, sentirme libre. Amo estar en familia, amo vivir en matrimonio, amo construirme como mujer para ser mi mejor versión y prepararme para ser madre.
 3. ¿Qué no me gusta de la vida?
+   > La duda, la guerra, la discriminación, los mensajes de odio.
 4. ¿Cuál es mi mayor miedo?
+   > Fracturas familiares.
 5. ¿Cuál es mi sueño más grande?
 
 ## V. Define tu NO editorial (5 minutos)
@@ -256,6 +261,10 @@ Escribe 5 temas específicos que JAMÁS publicarás porque no te posicionan estr
 - Punto A — Mi cliente está en… ¿Cuál es su dolor? ¿Qué quiere cambiar? ¿De qué está harto?
 - Punto B — Resultado final concreto: ¿Cómo se ve? ¿Cómo se siente? ¿En quién se transforma?
 - Mapa inverso: 1) Resultado final de mi curso: ___ 2) ¿Qué tiene que pasar justo antes? ___ 3) Sigue retrocediendo hasta el inicio (resultado final + paso previo + paso previo… = punto de inicio). Las etapas se vuelven las fases/módulos.
+
+## Y. Nombre del método (línea editorial)
+Objetivo: dar identidad al contenido. Ejemplos del reto: Método C.R.E.A. · Sistema VENTA 360 · Framework IMPACT.
+- Mi método: CREA (Conexión, Rutinas, Estructura, Autonomía) — ¿se queda este nombre?
 
 ## J. Pilar → persona → dolor → deseo → transformación (diapositiva del reto)
 Por cada pilar: Pilar de valor (propuesta central y enfoque) → Tipo de persona (audiencia ideal y rasgos) → Dolor profundo (problema emocional o práctico) → Deseo real (resultado o anhelo concreto) → Transformación (estado esperado tras el cambio).
