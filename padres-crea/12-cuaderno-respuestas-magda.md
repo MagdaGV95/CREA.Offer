@@ -149,14 +149,21 @@ Lectura: 5 (potencial humano) y 6 (familia) son paraguas amplios, mejor como ter
 14. ¿Qué pensamiento se repite en su mente cuando sienten que no avanzan?
    > "No sé si es lo correcto." "¿Lo estaré haciendo bien?" "¿Y si no funciona?" "No vienen los resultados." "No vale la pena intentarlo, no va a cambiar." "No creo poder hacerlo." "Es difícil, no tengo tiempo." "Mi hijo no escucha y no quiere hacerlo." "No quiero pegarle."
 15. ¿Qué dolor, deseo o tensión humana hace que mi línea editorial pueda captar su atención de forma poderosa?
-   > [Magda pidió ayuda; quiere que vaya orientado al dolor. Opciones propuestas en el chat del 6 dic, pendiente de que elija.]
+   > Magda eligió combinar el agotamiento de hacerlo todo + la duda constante (redacción propuesta por Claude, a validar):
+   > "Lo doy todo por mi hijo, termino agotada, y aun así me pregunto: ¿lo estaré haciendo bien?"
+   > Tensión: lo visible (cansancio, hacerlo todo solos) + lo que sienten por dentro (duda, nadie les enseñó). La respuesta de la marca: claridad paso a paso.
 
-## H. Zona prolífica
-1. **Mentalidad identificada:** ¿Qué necesitan las personas que yo les puedo dar o satisfacer? ¿Están dispuestas a pagar por ello (cuál es mi argumento)? ¿Es urgente?
-2. **Mercado significativo:** ¿Qué podría ofrecer que millares de personas necesitan, que miles ya cubren tal cual y por lo que la gente ya gasta millones?
-3. **Producto o servicio en tendencia:** ¿Qué puedo ofrecer que haga que la gente se sienta bien o contenta, quiera presumirlo y cada vez más personas lo quieran consumir?
-4. **Alta demanda de mercado:** ¿Qué puedo ofrecer que cada vez más personas nuevas consuman, que millones en el mundo quieran y necesiten, y que hoy se busque y se compre?
-5. **Todavía poca penetración de mercado:** ¿Qué puedo ofrecer que mucha más gente todavía no conoce, que se está apenas enterando, y que pocas personas consumen todavía?
+## H. Zona prolífica ✅ (respondido por Magda, 6 dic 2026)
+1. **Necesidad identificada:** ¿Qué necesitan las personas que yo les puedo dar? ¿Están dispuestas a pagar por ello (cuál es mi argumento)? ¿Es urgente?
+   > Puedo mentorearlos con la metodología correcta para que acompañen a sus hijos durante su desarrollo ejerciendo su liderazgo parental de forma efectiva. Están dispuestos a aprender y ahorrarse el tiempo, y están dispuestos a no perderse la infancia de sus hijos, a estar presentes el tiempo que comparten juntos. Es urgente porque los niños no dejan de crecer (dejar la ropa tan rápido, en corto tiempo, es una señal de ello); jamás volverán a ser pequeños y nosotros los adultos dejaremos de ser su primer y único modelo. Comenzarán a tomar hábitos, ideas y acciones de otros a su alrededor, y es importante que mientras son pequeños podamos darles los valores, la seguridad, la confianza y las herramientas para que puedan afrontar, adoptar o no las nuevas formas de vida que se presenten en su crecimiento, con los valores familiares inculcados por los padres.
+2. **Mercado significativo:** ¿Qué ofrezco que miles de personas necesitan y por lo que la gente ya gasta dinero?
+   > Acompañamiento a adultos en el desarrollo infantil.
+3. **Producto o servicio en tendencia:** ¿Qué puedo ofrecer que haga que la gente se sienta bien, quiera presumirlo y cada vez más personas lo quieran?
+   > El padre en sus conversaciones suma: "Mi hijo…", porque siente sus logros como propios al ser el adulto a cargo. Cada logro en los hitos del desarrollo, habilidades y otros que adquiera son triunfos para el padre, que es feliz de celebrar: desde gatear, sentarse, caminar, sus primeras palabras, el potty, organizar su cuarto, ponerse los zapatos, vestirse por sí mismo (en general actividades de cuidado personal y cuidado del orden en el hogar adecuadas a su edad, resolutivas y funcionales para el funcionamiento del hogar).
+4. **Alta demanda de mercado:** ¿Qué ofrezco que cada vez más personas buscan y compran hoy?
+   > Acompañamiento grupal o 1:1. Sentirse mejor en el rol como padres.
+5. **Todavía poca penetración de mercado:** ¿Qué ofrezco que mucha gente todavía no conoce o se está apenas enterando?
+   > El poder de las rutinas en niños pequeños, el uso de consignas cortas.
 
 ## K. Mapea los dolores y deseos detrás de cada pilar (ejercicio central del reto)
 Responder por cada pilar: Vida en orden · Me elijo · Fin del ciclo.
