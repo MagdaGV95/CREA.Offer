@@ -247,9 +247,15 @@ Camino: inconsciente → consciente de la necesidad → encontrar solución → 
 Escribe 5 temas específicos que JAMÁS publicarás porque no te posicionan estratégicamente ni generan conversión real.
 1. Política o geopolítica.
 2. Criptomonedas.
-3. [Magda pidió más ideas; opciones en el chat del 6 dic]
-4.
-5.
+3. Diagnósticos médicos o psicológicos (TDAH, autismo, trastornos).
+4. Dietas, peso o cifras del cuerpo.
+5. Los detalles de experiencias dolorosas (la historia se cuenta como heroína).
+6. Criticar otros estilos de crianza o a otras mamás.
+7. La "guerra de sexos" (hombres contra mujeres).
+8. Debates religiosos (la fe se nota en los valores).
+9. Chismes, farándula o tendencias virales sin relación con la familia.
+10. Detalles íntimos del matrimonio o de la familia sin su permiso.
+(3–10 propuestos por Claude y aprobados por Magda, 6 dic 2026.)
 
 ## W. Repetición con propósito
 "Cuando la gente repite tu frase, ya está lista para comprar." Crea tu propio vocabulario: frases propias y memorables · símbolos reconocibles · "enemigos" claramente definidos · visión clara del futuro.
@@ -258,6 +264,7 @@ Escribe 5 temas específicos que JAMÁS publicarás porque no te posicionan estr
 - Mis "enemigos" (lo que combato, no personas):
   > La autoridad se ejerce con liderazgo, no con miedo. Sé la persona que sigan por admiración, no por obligación. Sé la persona en quien confían porque demostraste que cumples: más acción, menos palabras.
 - Mi visión del futuro:
+  > Idea de Magda: que podamos salir con menos miedo, porque las personas que tenemos valores familiares los hemos puesto muy firmes, poniendo primero el diálogo antes que la violencia. (Redacción final pendiente; propuestas en el chat del 6 dic.)
 
 ## X. Define tu transformación (Punto A → Punto B) y mapa de transformación inversa
 - Punto A — Mi cliente está en… ¿Cuál es su dolor? ¿Qué quiere cambiar? ¿De qué está harto?
@@ -266,7 +273,7 @@ Escribe 5 temas específicos que JAMÁS publicarás porque no te posicionan estr
 
 ## Y. Nombre del método (línea editorial)
 Objetivo: dar identidad al contenido. Ejemplos del reto: Método C.R.E.A. · Sistema VENTA 360 · Framework IMPACT.
-- Mi método: CREA (Conexión, Rutinas, Estructura, Autonomía) — ¿se queda este nombre?
+- Mi método: **CREA** (Conexión, Rutinas, Estructura, Autonomía) — ✅ se queda tal cual (decisión de Magda, 6 dic 2026).
 
 ## J. Pilar → persona → dolor → deseo → transformación (diapositiva del reto)
 Por cada pilar: Pilar de valor (propuesta central y enfoque) → Tipo de persona (audiencia ideal y rasgos) → Dolor profundo (problema emocional o práctico) → Deseo real (resultado o anhelo concreto) → Transformación (estado esperado tras el cambio).
