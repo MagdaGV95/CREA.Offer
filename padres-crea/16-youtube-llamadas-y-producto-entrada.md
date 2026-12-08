@@ -62,3 +62,18 @@ Conexión con la marca: los 3 videos enseñan el primer pilar (comunicación/con
 2. ~~La llamada~~ → resuelto: gratuita, de descubrimiento, cierre 1:1 hacia el ticket con Magda.
 3. ~~Calendario~~ → resuelto: calendario de 2clicks.
 4. Nombre y precio exacto del producto de entrada.
+
+## Secuencia de regalos → llamada → oferta (decisión de Magda, 8 dic 2026)
+1. **Regalo 1** (gratis).
+2. **Regalo 2** (gratis, sorpresa) → al final, invitación a **agendar llamada gratuita** con Magda (calendario 2clicks).
+3. **Página de gracias tras agendar** → oferta del **recurso 3** a precio simbólico, para hacer comunidad (oferta de un solo clic, solo en esa página).
+4. **Circuito de emails** después de agendar: recordatorios de la llamada y de las fechas pendientes (llamada, clase del miércoles, cierre de inscripciones).
+
+**Recomendación de Claude: en la llamada, hacer ya la oferta.** La persona que agenda y llena el formulario ya está caliente; mandarla a la clase la enfría y le añade un paso. La clase gratuita queda como plan B dentro de la llamada: para quien no está lista o no califica ("Te invito a mi clase del miércoles; ahí verás el método completo").
+
+**Emails sugeridos tras agendar:**
+- Inmediato: confirmación + qué preparar + recordatorio del recurso 3 (si no lo compró).
+- 24 h antes: "Mañana hablamos" + una pregunta para pensar.
+- 1 h antes: enlace de la llamada.
+- Si no se presenta: "Te esperé, ¿reagendamos?" + enlace.
+- Después de la llamada (no compró): seguimiento a las 24 h, testimonio/caso a los 3 días, invitación a la clase del miércoles, aviso de cierre de inscripciones.
