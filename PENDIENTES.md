@@ -11,6 +11,7 @@ Enfoque actual: **oferta de padres** (`padres-crea/`). Oferta de mujeres en paus
 - [ ] Completar enlaces en los textos: clase (Zoom u otra), grupo de WhatsApp, correo de contacto, descargas de regalos.
 
 ## 🟡 Esta semana
+- [ ] YouTube: 3 videos largos + landing para agendar llamada + banner hacia la clase gratuita; producto de entrada de pago (50–200 USD). Ver `padres-crea/16-youtube-llamadas-y-producto-entrada.md`.
 - [ ] Magda responde sus preguntas del reto en `padres-crea/12-cuaderno-respuestas-magda.md` (temas, valores, valor de transformación, 4 filtros, línea editorial, cliente ideal, dolores, zona prolífica).
 - [ ] Aplicar las 9 conversaciones completas (ya registradas en `padres-crea/10-notas-reto-legacy.md`) a la presentación de venta.
 - [ ] Completar: dolor real actual, freno principal, referentes de crianza y visión a 5 años (`padres-crea/08` y `09`).
