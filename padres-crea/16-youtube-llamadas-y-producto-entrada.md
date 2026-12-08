@@ -12,12 +12,28 @@
 Magda: Piaget fue famoso y lo que dice sí compagina, pero no es una regla; según los intereses, contexto, estimulación, ambientes y edad se pueden diseñar y adecuar situaciones, eventos y experiencias para la adquisición intencional de conocimientos y habilidades.
 Nota: evitar decir en público "Piaget solo lo hizo con sus hijos" (empezó observando a sus tres hijos, pero luego investigó con muchos niños). Versión segura: "Las etapas del desarrollo son una guía, no una regla. Lo he visto con cientos de niños en el aula y en sus hogares: cuando diseñas el ambiente según sus intereses, contexto y edad, el aprendizaje sucede de forma intencional."
 
-## Serie de YouTube (3 videos largos, 15–25 min) — propuesta
-Cada video enseña algo real, muestra autoridad y termina invitando a agendar llamada.
-1. **"Por qué tu hijo no te escucha (y las 3 frases que lo cambian)"** — conectar antes de corregir; consignas cortas; desde bebés (baby sign language desde ~3 meses) hasta 5 años.
-2. **"Rutinas sin pelea: mañanas, comidas, cambios de pañal y noches"** — transiciones, avisar antes, rutinas visuales, tareas por edad; resistencia a los 8 meses en el cambio de pañal.
-3. **"Tu hijo imita al adulto que eres: calma, límites y reparación"** — regulación del adulto, sostener límites, qué hacer después de gritar; zona de desarrollo próximo explicada fácil.
-Cierre de cada video: "Si quieres que veamos tu caso, agenda una llamada conmigo" → landing de llamada. Mencionar también la clase gratuita.
+## Serie de YouTube v2 — "La comunicación en cada etapa" (decisión de Magda, 8 dic 2026)
+Hilo de dolor: no poder comunicarse; lo difícil que son los berrinches cuando no nos entendemos. Cada video da una herramienta aplicable desde ya, con resultados tempranos que dan credibilidad.
+
+**Estructura de cada video (15–25 min):** gancho con el dolor → por qué pasa (desde el desarrollo, fácil de entender) → la herramienta → demostración/ejemplos por edad → "pruébalo hoy" (victoria rápida) → cierre: agenda una llamada + clase gratuita del miércoles.
+
+1. **"¿Por qué no me escucha? ¿Por qué tengo que repetirlo todo?"** (aprox. 1–6 años)
+   - Dolor: repetir 10 veces, terminar gritando.
+   - Por qué: le hablamos desde lejos, con frases largas y varias instrucciones a la vez.
+   - Herramienta: estrategia **Nombre + acción + objeto** ("Mateo, ponte los zapatos"): acércate, a su altura, una consigna a la vez, dila una vez con calma y firmeza, quédate hasta que termine.
+   - Pruébalo hoy: una sola consigna en la rutina de la mañana.
+2. **"Antes de las palabras: cómo tu bebé puede decirte lo que necesita"** (desde los primeros meses)
+   - Dolor: llora y no sabes qué quiere; berrinches por no entenderse.
+   - Herramienta: **baby sign language** acompañando las primeras palabras (señas básicas: comer, más, leche, dormir, cambio, terminado). Se puede empezar a modelar desde los primeros meses; el bebé las devuelve cuando está listo.
+   - Mensaje clave: las señas acompañan el habla, no la sustituyen.
+   - Pruébalo hoy: 2 señas en la comida.
+3. **"Si a tu hijo todavía no se le entiende: señas, praxias y juegos para la boca"** (1–3 años)
+   - Dolor: ya tiene 1 o 2 años, no articula bien y se frustra.
+   - Herramientas: seguir usando señas mientras se desarrolla el lenguaje oral + **praxias** y juegos **fonoarticuladores y orofaciales** (soplar, inflar mejillas, mover la lengua, sonidos de animales) para fortalecer los músculos de la cara y la boca.
+   - Cuidado: es estimulación educativa; si hay preocupación por el habla, recomendar evaluación con terapeuta de lenguaje.
+   - Pruébalo hoy: 5 minutos de juego de soplar o caras frente al espejo.
+
+Conexión con la marca: los 3 videos enseñan el primer pilar (comunicación/conexión) y llevan a la llamada y a la clase gratuita.
 
 ## Landing para agendar llamada — borrador
 - Título: "Hablemos de tu hijo y de lo que está pasando en casa"
