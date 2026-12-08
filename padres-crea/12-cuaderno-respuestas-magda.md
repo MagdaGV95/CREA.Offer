@@ -320,13 +320,26 @@ Objetivo: dar identidad al contenido. Ejemplos del reto: Método C.R.E.A. · Sis
      > Logra guiar a tus hijos paso a paso en el hogar sin gritos. Crea la seguridad, confianza y autonomía en tu hijo sin culpa, sin gritos, conectando con él mientras recuperas tiempo para ti y tienes confianza en el líder parental que eres.
      > Versiones cortas con la fórmula (propuestas por Claude, a validar): "Logra que tu hijo coopere y gane autonomía en 8 semanas, sin gritos, sin culpa y sin perder la conexión."
      > Ajuste de Magda (8 dic 2026): la promesa debe aplicar igual a un bebé de 8 meses que a un niño de 5 años. Foco: herramientas de comunicación para tener fluidez en las rutinas, sin forzar, con cooperación y autonomía progresiva.
+     > Dato de Magda: a los ~8 meses empiezan a moverse más (resistencia en el cambio de pañal, se empujan con las piernas); la comunicación se puede practicar desde los 3 meses, incluido baby sign language.
      > Opciones v2 (a validar): A) "Logra rutinas fluidas con tu hijo en 8 semanas, sin forzar ni gritar, con herramientas de comunicación que construyen cooperación y autonomía a su ritmo." B) "Desde los 8 meses hasta los 5 años: comunícate con tu hijo para que las rutinas fluyan, sin forzar, y crezca su autonomía paso a paso." C) "Logra que las rutinas con tu hijo fluyan en 8 semanas, sin forzar, sin gritos, sin importar si tiene 8 meses o 5 años."
 4. **Identifica objeciones del cliente** (bloqueos de ejecución, no de compra: miedos, dudas, falta de habilidades, confusión, creencias limitantes).
    - ¿Qué podría hacer que mi alumno abandone?
+     > Resistencia humana, no creerse capaz, tener un acierto y después abandonar sin darle seguimiento.
    - ¿Qué no sabe hacer hoy?
+     > Comunicarse con consignas cortas, sostener límites, comunicación afectiva, regulación emocional propia.
    - ¿Qué le da miedo?
+     > Equivocarse, repetir, gritar, traumar a sus hijos.
    - ¿Qué cree que NO puede lograr?
+     > No cree que pueda hacerlo solo sin un guía; ya intentó cosas de internet, consejos de padres, vecinos y amigos, y no tiene los resultados que quiere sostenibles en el tiempo.
 5. **Nutre elementos secundarios** (plantillas, checklists, manuales…). Ya en la oferta: guía "Qué esperar a cada edad", kit de consignas, ritual de la comida, rutinas visuales. ¿Algo más?
+   > Magda: "Recomiéndame. Tenemos productos gratis que hicimos de una presentación (Conferencia CREA: 'Lo puedo hacer desde hoy' y 'Nuestro ritual de la comida'), eso podría ayudarle."
+   > Propuesta de Claude (ligada a cada objeción, a validar):
+   > - Registro de pequeñas victorias (tracker semanal) → contra "un acierto y luego abandona" y "no me creo capaz".
+   > - Plan de calma del adulto (pausa, respiración 4-4-4-4, "me doy algo") → regulación emocional propia, miedo a gritar.
+   > - Guía de reparación: qué hacer después de gritar → miedo a traumar, culpa.
+   > - Frases para sostener un límite con calma + frases de comunicación afectiva → límites y comunicación afectiva.
+   > - Tarjetas de baby sign language (desde ~3 meses) → para bebés.
+   > - Ya existentes: kit de consignas "Lo puedo hacer desde hoy", "Nuestro ritual de la comida", guía "Qué esperar a cada edad", rutinas visuales.
 6. **Estructura del método: C.R.E.A.** — Conexión · Rutinas · Estructura · Autonomía.
 7. **Sistema de contenido:** cómo conviertes tu método en módulos y clases fáciles de seguir — módulos claros · orden lógico · progreso · promesa · identidad · método · transformación · naming.
 
