@@ -36,6 +36,9 @@ Hilo de dolor: no poder comunicarse; lo difícil que son los berrinches cuando n
 Conexión con la marca: los 3 videos enseñan el primer pilar (comunicación/conexión) y llevan a la llamada y a la clase gratuita.
 
 ## Landing para agendar llamada — borrador
+**Decisión de Magda:** la llamada es **gratuita**, de descubrimiento. Su objetivo es llevar a la persona a tomar el ticket con Magda: escucha su dolor y le explica cómo puede ayudarle, con cierre uno a uno. Se agenda en el **calendario de 2clicks**.
+
+**Estructura sugerida de la llamada (30 min):** 1) conexión y permiso (2 min) · 2) su situación hoy, punto A (8 min) · 3) a dónde quiere llegar, punto B, y por qué ahora (5 min) · 4) qué le ha impedido lograrlo (5 min) · 5) cómo puedo ayudarte: presentar la oferta que encaja (5 min) · 6) inversión, dudas y decisión (5 min).
 - Título: "Hablemos de tu hijo y de lo que está pasando en casa"
 - Subtítulo: "Una llamada de 20–30 minutos para entender tu situación y decirte cuál es tu siguiente paso."
 - Para quién: mamás y papás de niños de 0 a 6 años que quieren guiar a sus hijos sin gritos y con confianza en su rol.
@@ -56,6 +59,6 @@ Conexión con la marca: los 3 videos enseñan el primer pilar (comunicación/con
 
 ## Preguntas abiertas
 1. En la clase, ¿el producto de entrada va antes de la Oferta 1, o como alternativa (downsell) para quien no compra la Oferta 1?
-2. La llamada: ¿gratuita? ¿para qué oferta (Oferta 1 o tickets más altos)?
-3. Herramienta de calendario (Calendly, 2clicks u otra).
+2. ~~La llamada~~ → resuelto: gratuita, de descubrimiento, cierre 1:1 hacia el ticket con Magda.
+3. ~~Calendario~~ → resuelto: calendario de 2clicks.
 4. Nombre y precio exacto del producto de entrada.
