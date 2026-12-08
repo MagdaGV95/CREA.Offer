@@ -292,7 +292,10 @@ Escribe 5 temas específicos que JAMÁS publicarás porque no te posicionan estr
 
 ## X. Define tu transformación (Punto A → Punto B) y mapa de transformación inversa
 - Punto A — Mi cliente está en… ¿Cuál es su dolor? ¿Qué quiere cambiar? ¿De qué está harto?
+  > Ama a su hijo, quiere apoyarlo en su desarrollo pero no sabe cómo hacerlo; sabe que no es experto y quiere guiarlo, pero se cansa, puede alzar la voz y dejarse a sí mismo en el camino. Se ve cansado, con dudas y sin resultados, o con resultados esporádicos.
 - Punto B — Resultado final concreto: ¿Cómo se ve? ¿Cómo se siente? ¿En quién se transforma?
+  > Se siente optimista, seguro y confiado en su rol; se ve con ánimo y autoestima ante los retos y desafíos ya logrados; se transforma en un padre que conoce la dirección y fácilmente puede replicarlo con un segundo o tercer hijo.
+  > (Nota: "se ven cansados, con dudas y sin resultados o esporádicos" se movió al Punto A.)
 - Mapa inverso: 1) Resultado final de mi curso: ___ 2) ¿Qué tiene que pasar justo antes? ___ 3) Sigue retrocediendo hasta el inicio (resultado final + paso previo + paso previo… = punto de inicio). Las etapas se vuelven las fases/módulos.
 
 ## Y. Nombre del método (línea editorial)
@@ -309,9 +312,13 @@ Objetivo: dar identidad al contenido. Ejemplos del reto: Método C.R.E.A. · Sis
 1. **Define tu transformación (Punto A → Punto B):** ver X.
 2. **Elige tu nicho y problema:**
    - Nicho:
+     > Padres de hijos pequeños (0–6 años).
    - Problema:
+     > Restaurar la seguridad y confianza de los padres en su rol, dándoles herramientas pedagógicas y en neurociencia para ejercer su autoridad y liderazgo parental, para guiar a sus hijos sin perder la conexión, con buena comunicación y fluidez, mientras desarrollan autonomía progresiva en ellos.
 3. **Formula tu promesa principal.** Fórmula: Logra ______ en ______ sin ______. (Ejemplo del reto: "Pierde 5 kg en 30 días sin dejar de comer lo que te gusta".)
    - Mi promesa:
+     > Logra guiar a tus hijos paso a paso en el hogar sin gritos. Crea la seguridad, confianza y autonomía en tu hijo sin culpa, sin gritos, conectando con él mientras recuperas tiempo para ti y tienes confianza en el líder parental que eres.
+     > Versiones cortas con la fórmula (propuestas por Claude, a validar): "Logra que tu hijo coopere y gane autonomía en 8 semanas, sin gritos, sin culpa y sin perder la conexión."
 4. **Identifica objeciones del cliente** (bloqueos de ejecución, no de compra: miedos, dudas, falta de habilidades, confusión, creencias limitantes).
    - ¿Qué podría hacer que mi alumno abandone?
    - ¿Qué no sabe hacer hoy?
