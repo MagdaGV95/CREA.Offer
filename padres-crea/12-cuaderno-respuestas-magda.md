@@ -319,6 +319,8 @@ Objetivo: dar identidad al contenido. Ejemplos del reto: Método C.R.E.A. · Sis
    - Mi promesa:
      > Logra guiar a tus hijos paso a paso en el hogar sin gritos. Crea la seguridad, confianza y autonomía en tu hijo sin culpa, sin gritos, conectando con él mientras recuperas tiempo para ti y tienes confianza en el líder parental que eres.
      > Versiones cortas con la fórmula (propuestas por Claude, a validar): "Logra que tu hijo coopere y gane autonomía en 8 semanas, sin gritos, sin culpa y sin perder la conexión."
+     > Ajuste de Magda (8 dic 2026): la promesa debe aplicar igual a un bebé de 8 meses que a un niño de 5 años. Foco: herramientas de comunicación para tener fluidez en las rutinas, sin forzar, con cooperación y autonomía progresiva.
+     > Opciones v2 (a validar): A) "Logra rutinas fluidas con tu hijo en 8 semanas, sin forzar ni gritar, con herramientas de comunicación que construyen cooperación y autonomía a su ritmo." B) "Desde los 8 meses hasta los 5 años: comunícate con tu hijo para que las rutinas fluyan, sin forzar, y crezca su autonomía paso a paso." C) "Logra que las rutinas con tu hijo fluyan en 8 semanas, sin forzar, sin gritos, sin importar si tiene 8 meses o 5 años."
 4. **Identifica objeciones del cliente** (bloqueos de ejecución, no de compra: miedos, dudas, falta de habilidades, confusión, creencias limitantes).
    - ¿Qué podría hacer que mi alumno abandone?
    - ¿Qué no sabe hacer hoy?
