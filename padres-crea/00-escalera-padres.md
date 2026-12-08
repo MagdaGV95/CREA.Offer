@@ -14,3 +14,8 @@ Base: Conferencia CREA del Consulado + Regalo 1 ("Lo puedo hacer desde hoy", con
 Notas:
 - Análisis de conducta: posicionamiento pedagógico/educativo, no clínico. Ante sospecha de retrasos del desarrollo, trastornos o abuso, remitir a pediatra o especialista.
 - Videos de niños: pedir consentimiento escrito de ambos padres, no publicar nunca, guardar en lugar privado y borrar al terminar.
+
+## Idea nueva (8 dic 2026): producto de entrada de bajo precio
+Magda quiere una entrada de 50–200 USD, automática (se compra y se usa a cualquier hora sin su tiempo), que dé acceso a la comunidad y genere flujo de efectivo.
+Propuesta a validar: mini-curso grabado + kit (consignas, ritual de la comida, rutinas visuales) a 47–97 USD, con el precio acreditado si después entra a la Oferta 1. Opción alternativa: membresía de comunidad mensual (ej. 27 USD/mes).
+Escalera resultante: clase gratuita → producto de entrada (47–97) → Oferta 1 (947–1,097) → Oferta 2 → Oferta 3.

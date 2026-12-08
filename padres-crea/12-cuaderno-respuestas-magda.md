@@ -236,6 +236,12 @@ Validar: ¿Esto me representa de verdad y se entiende claramente lo que sostengo
 ¿Quién lo hace muy bien? (lista de 10 → el o la mejor) · ¿Qué hace bien? · ¿Por qué lo hace bien? · ¿Qué podría hacer mejor? · ¿Cuál es su distintivo? · ¿Qué los distingue de los demás? · ¿Cuál es su oferta (A, B, C)? · ¿Qué es lo que verdaderamente ofrece? (transformación) · ¿Por qué tiene tantos clientes? · ¿Qué lo distingue de sus competidores? (secret sauce)
 YO: ¿Cómo lo puedo hacer mejor? ¿Qué puedo modelar sin copiar? ¿Qué tengo que evitar? ¿Cuál es mi precio ideal?
 Versión Día 1: ¿Quién es tu referente 10X? ¿Qué hace mejor? ¿Qué lo diferencia? ¿Cuál es su secret sauce?
+Respuestas de Magda (8 dic 2026):
+1. Referente 10X: "Mmm, no tengo a nadie en mente." → pendiente: elegir 2–3 educadoras/creadoras de crianza en español para estudiarlas.
+2. (Respondido sobre sí misma) Cercanía, acompañamiento grupal, sesiones de preguntas y respuestas. Entiendo lo que sucede en casa, el proceso de aprendizaje, el desarrollo de los niños desde sus milestones, la zona de desarrollo próximo, la taxonomía de Bloom para el aprendizaje llevado de la educación formal de aula/institución a prácticas aplicables y adaptables al entorno del hogar y a las características de la edad.
+3. (Su secret sauce) La perspectiva; mi experiencia en el campo profesional dentro del aula real con más de 60 niños por ciclo escolar y el acompañamiento de bebés y niños pequeños en sus hogares, de diferentes culturas, con… [Magda: termina esta frase]
+4. Modelar / evitar: Tengo estrategias propias; debo evitar juicios o críticas a otros métodos.
+5. Precio ideal: además de la oferta de 947–1,097, quiere algo más barato de 50–200 USD que dé entrada a la comunidad, que no tome mucho de su tiempo, que se pueda comprar en línea fácilmente a cualquier hora, como primera entrada y para empezar a recibir flujo de efectivo.
 
 ## S. La gente solo compra transformación (estatus, dinero, salud, amor/felicidad) — Extra
 1. ¿Cuál es la principal transformación que ofrece mi oferta irresistible?
